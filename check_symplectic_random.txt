@@ -1,0 +1,6 @@
+random theta: k=2 p=1  from matrices 4.61198798  formula 4.61198798  |div|^2 part 0.0222  N(theta,e) 3.80
+random theta: k=3 p=1  from matrices 7.01816713  formula 7.01816713  |div|^2 part 0.0815  N(theta,e) 27.63
+random theta: k=4 p=1  from matrices 7.63181244  formula 7.63181244  |div|^2 part 0.8696  N(theta,e) -24.48
+random theta: k=2 p=2  from matrices 5.86407964  formula 5.86407964  |div|^2 part 0.0814  N(theta,e) -24.03
+random theta: k=3 p=2  from matrices 6.65630036  formula 6.65630036  |div|^2 part 5.1221  N(theta,e) -339.35
+random theta: k=2 p=3  from matrices 2.37680548  formula 2.37680548  |div|^2 part 7.5338  N(theta,e) 407.07

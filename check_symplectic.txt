@@ -1,0 +1,7 @@
+k=2 p=1 dim=14 space=14  Ric(g)/g=5.000000 (k+2p+1=5, defect 0.0e+00)  trace 6.9e-17  div 3.1e-16  quotient -1.158167  formula -1.158167
+k=3 p=1 dim=24 space=27  Ric(g)/g=6.000000 (k+2p+1=6, defect 0.0e+00)  trace 9.1e-17  div 1.4e-16  quotient -1.283279  formula -1.283279
+k=4 p=1 dim=36 space=44  Ric(g)/g=7.000000 (k+2p+1=7, defect 4.4e-16)  trace 3.3e-16  div 3.1e-16  quotient -1.366903  formula -1.366903
+k=2 p=2 dim=22 space=27  Ric(g)/g=7.000000 (k+2p+1=7, defect 4.4e-16)  trace 2.2e-16  div 2.4e-16  quotient -0.833567  formula -0.833567
+k=3 p=2 dim=36 space=44  Ric(g)/g=8.000000 (k+2p+1=8, defect 4.4e-16)  trace 2.1e-16  div 2.4e-16  quotient -0.839710  formula -0.839710
+k=2 p=3 dim=30 space=44  Ric(g)/g=9.000000 (k+2p+1=9, defect 0.0e+00)  trace 9.3e-17  div 4.0e-16  quotient -0.652169  formula -0.652169
+k=3 p=3 dim=48 space=65  Ric(g)/g=10.000000 (k+2p+1=10, defect 0.0e+00)  trace 4.4e-16  div 2.2e-16  quotient -0.528000  formula -0.528000

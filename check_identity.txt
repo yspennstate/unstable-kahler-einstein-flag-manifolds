@@ -1,0 +1,2 @@
+cases 870 form mismatches 0 co-closed failures 0 value failures 0
+symbolic: identity True | co-closed True | value True | S(theta_*) = 2(k+2)(k^2-1) beta F True | S(theta_*, eta) = 0 for beta = 0 True

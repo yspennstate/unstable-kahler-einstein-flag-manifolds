@@ -1,0 +1,558 @@
+{
+  "labels": {
+    "nt:divpf": [
+      "5.3",
+      "8",
+      "section*.34"
+    ],
+    "nt:gram": [
+      "5.4",
+      "10",
+      "section*.45"
+    ],
+    "nt:iota": [
+      "5.4",
+      "11",
+      "section*.47"
+    ],
+    "nt:l114": [
+      "3",
+      "4",
+      "section*.11"
+    ],
+    "nt:l122": [
+      "3.1",
+      "4",
+      "section*.12"
+    ],
+    "nt:l148": [
+      "4",
+      "5",
+      "section*.13"
+    ],
+    "nt:l155": [
+      "4",
+      "5",
+      "section*.14"
+    ],
+    "nt:l164": [
+      "5",
+      "5",
+      "section*.16"
+    ],
+    "nt:l168": [
+      "5",
+      "5",
+      "section*.17"
+    ],
+    "nt:l172": [
+      "5",
+      "5",
+      "section*.18"
+    ],
+    "nt:l179": [
+      "5",
+      "5",
+      "section*.19"
+    ],
+    "nt:l205": [
+      "5.1",
+      "6",
+      "section*.20"
+    ],
+    "nt:l211": [
+      "5.1",
+      "6",
+      "section*.21"
+    ],
+    "nt:l215": [
+      "5.1",
+      "6",
+      "section*.22"
+    ],
+    "nt:l221": [
+      "5.2",
+      "6",
+      "section*.23"
+    ],
+    "nt:l225": [
+      "5.2",
+      "6",
+      "section*.24"
+    ],
+    "nt:l231": [
+      "5.2",
+      "6",
+      "section*.25"
+    ],
+    "nt:l235": [
+      "5.2",
+      "7",
+      "section*.26"
+    ],
+    "nt:l237": [
+      "5.2",
+      "7",
+      "section*.27"
+    ],
+    "nt:l243": [
+      "5.2",
+      "7",
+      "section*.28"
+    ],
+    "nt:l250": [
+      "5.2",
+      "7",
+      "section*.29"
+    ],
+    "nt:l255": [
+      "5.2",
+      "7",
+      "section*.30"
+    ],
+    "nt:l262": [
+      "5.3",
+      "7",
+      "section*.31"
+    ],
+    "nt:l270": [
+      "5.3",
+      "7",
+      "section*.32"
+    ],
+    "nt:l273": [
+      "5.3",
+      "7",
+      "section*.33"
+    ],
+    "nt:l294": [
+      "5.4",
+      "8",
+      "section*.35"
+    ],
+    "nt:l308": [
+      "5.4",
+      "8",
+      "section*.36"
+    ],
+    "nt:l317": [
+      "5.4",
+      "8",
+      "section*.37"
+    ],
+    "nt:l322": [
+      "5.4",
+      "8",
+      "section*.38"
+    ],
+    "nt:l335": [
+      "5.4",
+      "9",
+      "section*.40"
+    ],
+    "nt:l348": [
+      "5.4",
+      "9",
+      "section*.41"
+    ],
+    "nt:l36": [
+      "1",
+      "1",
+      "section*.1"
+    ],
+    "nt:l362": [
+      "5.4",
+      "9",
+      "section*.42"
+    ],
+    "nt:l369": [
+      "5.4",
+      "10",
+      "section*.43"
+    ],
+    "nt:l379": [
+      "5.4",
+      "10",
+      "section*.44"
+    ],
+    "nt:l38": [
+      "1",
+      "1",
+      "section*.2"
+    ],
+    "nt:l41": [
+      "1.1",
+      "1",
+      "section*.3"
+    ],
+    "nt:l470": [
+      "6",
+      "12",
+      "section*.48"
+    ],
+    "nt:l58": [
+      "2",
+      "2",
+      "section*.5"
+    ],
+    "nt:l61": [
+      "2.1",
+      "2",
+      "section*.6"
+    ],
+    "nt:l71": [
+      "2",
+      "3",
+      "section*.7"
+    ],
+    "nt:l87": [
+      "3",
+      "3",
+      "section*.8"
+    ],
+    "nt:l94": [
+      "3",
+      "3",
+      "section*.9"
+    ],
+    "nt:l98": [
+      "3",
+      "3",
+      "section*.10"
+    ],
+    "nt:pa": [
+      "5.4",
+      "10",
+      "section*.46"
+    ],
+    "nt:scal": [
+      "4.2",
+      "5",
+      "section*.15"
+    ],
+    "nt:tq": [
+      "5.4",
+      "9",
+      "section*.39"
+    ],
+    "nt:words": [
+      "1",
+      "2",
+      "section*.4"
+    ],
+    "sec:check": [
+      "6",
+      "12",
+      "section.6"
+    ],
+    "sec:criterion": [
+      "2",
+      "2",
+      "section.2"
+    ],
+    "sec:examples": [
+      "3",
+      "3",
+      "section.3"
+    ],
+    "sec:intro": [
+      "1",
+      "1",
+      "section.1"
+    ],
+    "sec:sp": [
+      "5",
+      "5",
+      "section.5"
+    ],
+    "sec:twistor": [
+      "4",
+      "5",
+      "section.4"
+    ],
+    "ssec:sp-d": [
+      "5.4",
+      "8",
+      "subsection.5.4"
+    ],
+    "ssec:sp-div": [
+      "5.3",
+      "7",
+      "subsection.5.3"
+    ],
+    "ssec:sp-space": [
+      "5.1",
+      "6",
+      "subsection.5.1"
+    ],
+    "ssec:sp-tensors": [
+      "5.2",
+      "6",
+      "subsection.5.2"
+    ]
+  },
+  "pdf": "53459a049e724b22f08cf18c259723c8c42b2d4bf93369665bfd55edd1c88468",
+  "review": {
+    "items": {
+      "70:M'": {
+        "reason": "listed with its meaning in this row",
+        "row": 37
+      },
+      "70:O": {
+        "reason": "part of the group name SO listed in this row",
+        "row": 7
+      },
+      "70:P'": {
+        "reason": "listed with its meaning in this row",
+        "row": 55
+      },
+      "70:R'": {
+        "reason": "listed with its meaning in this row",
+        "row": 55
+      },
+      "70:S'": {
+        "reason": "listed with its meaning in this row",
+        "row": 55
+      },
+      "70:Y": {
+        "reason": "a vector field whose horizontal lift appears in this row",
+        "row": 13
+      },
+      "70:Z_1": {
+        "reason": "a member of the family Z_k listed in this row",
+        "row": 6
+      },
+      "70:Z_2": {
+        "reason": "a member of the family Z_k listed in this row",
+        "row": 6
+      },
+      "70:\\Pi": {
+        "reason": "the projections listed in this row",
+        "row": 41
+      },
+      "70:\\R": {
+        "reason": "the real numbers, listed in this row",
+        "row": 8
+      },
+      "70:\\R^3": {
+        "reason": "the real coordinate space listed in this row",
+        "row": 8
+      },
+      "70:\\R^5": {
+        "reason": "the real coordinate space listed in this row",
+        "row": 8
+      },
+      "70:\\R^7": {
+        "reason": "the real coordinate space listed in this row",
+        "row": 8
+      },
+      "70:\\R^{2k}": {
+        "reason": "the real coordinate space listed in this row",
+        "row": 8
+      },
+      "70:\\Sigma_1": {
+        "reason": "the matrix Sigma of this row at index one",
+        "row": 67
+      },
+      "70:\\Xi_1": {
+        "reason": "the matrix Xi of this row at index one",
+        "row": 67
+      },
+      "70:\\alpha^2": {
+        "reason": "a power of the symbol listed in this row",
+        "row": 35
+      },
+      "70:\\barz_1": {
+        "reason": "complex conjugate, a convention listed in this row",
+        "row": 50
+      },
+      "70:\\beta^2": {
+        "reason": "a power of the symbol listed in this row",
+        "row": 35
+      },
+      "70:\\delta^2": {
+        "reason": "a power of the symbol listed in this row",
+        "row": 35
+      },
+      "70:\\gamma^2": {
+        "reason": "a power of the symbol listed in this row",
+        "row": 35
+      },
+      "70:\\operatorname{tr}": {
+        "reason": "the trace listed in this row",
+        "row": 20
+      },
+      "70:\\rho^2": {
+        "reason": "a power of the symbol listed in this row",
+        "row": 60
+      },
+      "70:\\varepsilon^2": {
+        "reason": "a power of the symbol listed in this row",
+        "row": 35
+      },
+      "70:\\varphi_{[X,v]}": {
+        "reason": "the two-form of this row at the vector [X,v]",
+        "row": 47
+      },
+      "70:\\varsigma^2": {
+        "reason": "a power of the symbol listed in this row",
+        "row": 60
+      },
+      "70:g^{-1}": {
+        "reason": "inverse of the group element listed in this row",
+        "row": 46
+      },
+      "70:k^2": {
+        "reason": "a power of the symbol listed in this row, the integer k",
+        "row": 6
+      },
+      "70:k^3": {
+        "reason": "a power of the symbol listed in this row, the integer k",
+        "row": 6
+      },
+      "70:p^2": {
+        "reason": "a power of the symbol listed in this row, the integer p",
+        "row": 32
+      },
+      "70:r^2": {
+        "reason": "square of the number r listed in this row",
+        "row": 65
+      },
+      "70:target-row-10@nt:l58": {
+        "reason": "the symbols of this row first appear in the passage at its page link",
+        "row": 10
+      },
+      "70:target-row-12@nt:l61": {
+        "reason": "the symbols of this row first appear in the passage at its page link",
+        "row": 12
+      },
+      "70:target-row-13@nt:l61": {
+        "reason": "the symbols of this row first appear in the passage at its page link",
+        "row": 13
+      },
+      "70:target-row-14@nt:l71": {
+        "reason": "the symbols of this row first appear in the passage at its page link",
+        "row": 14
+      },
+      "70:target-row-18@nt:l87": {
+        "reason": "the symbols of this row first appear in the passage at its page link",
+        "row": 18
+      },
+      "70:target-row-19@nt:l94": {
+        "reason": "the symbols of this row first appear in the passage at its page link",
+        "row": 19
+      },
+      "70:target-row-20@nt:l94": {
+        "reason": "the symbols of this row first appear in the passage at its page link",
+        "row": 20
+      },
+      "70:target-row-24@nt:l114": {
+        "reason": "the symbols of this row first appear in the passage at its page link",
+        "row": 24
+      },
+      "70:target-row-28@nt:l148": {
+        "reason": "the symbols of this row first appear in the passage at its page link",
+        "row": 28
+      },
+      "70:target-row-37@nt:l205": {
+        "reason": "the symbols of this row first appear in the passage at its page link",
+        "row": 37
+      },
+      "70:target-row-38@nt:l205": {
+        "reason": "the symbols of this row first appear in the passage at its page link",
+        "row": 38
+      },
+      "70:target-row-46@nt:l231": {
+        "reason": "the symbols of this row first appear in the passage at its page link",
+        "row": 46
+      },
+      "70:target-row-48@nt:l237": {
+        "reason": "the symbols of this row first appear in the passage at its page link",
+        "row": 48
+      },
+      "70:target-row-49@nt:l243": {
+        "reason": "the symbols of this row first appear in the passage at its page link",
+        "row": 49
+      },
+      "70:target-row-50@nt:l243": {
+        "reason": "the symbols of this row first appear in the passage at its page link",
+        "row": 50
+      },
+      "70:target-row-51@nt:l250": {
+        "reason": "the symbols of this row first appear in the passage at its page link",
+        "row": 51
+      },
+      "70:target-row-54@nt:l262": {
+        "reason": "the symbols of this row first appear in the passage at its page link",
+        "row": 54
+      },
+      "70:target-row-55@nt:l270": {
+        "reason": "the symbols of this row first appear in the passage at its page link",
+        "row": 55
+      },
+      "70:target-row-59@nt:l308": {
+        "reason": "the symbols of this row first appear in the passage at its page link",
+        "row": 59
+      },
+      "70:target-row-61@nt:l322": {
+        "reason": "the symbols of this row first appear in the passage at its page link",
+        "row": 61
+      },
+      "70:target-row-63@nt:l322": {
+        "reason": "the symbols of this row first appear in the passage at its page link",
+        "row": 63
+      },
+      "70:target-row-64@nt:tq": {
+        "reason": "the first of the four parts is defined at the page link, as the meaning column says",
+        "row": 64
+      },
+      "70:target-row-69@nt:l379": {
+        "reason": "the symbols of this row first appear in the passage at its page link",
+        "row": 69
+      },
+      "70:target-row-7@nt:l41": {
+        "reason": "the symbols of this row first appear in the passage at its page link",
+        "row": 7
+      },
+      "70:target-row-8@nt:words": {
+        "reason": "the symbols of this row first appear in the passage at its page link",
+        "row": 8
+      },
+      "70:u'": {
+        "reason": "listed with its meaning in this row",
+        "row": 46
+      },
+      "70:w_1": {
+        "reason": "an indexed element of the spaces listed in this row",
+        "row": 38
+      },
+      "70:w_2": {
+        "reason": "an indexed element of the spaces listed in this row",
+        "row": 38
+      },
+      "70:w_3": {
+        "reason": "an indexed element of the spaces listed in this row",
+        "row": 38
+      },
+      "70:x_1": {
+        "reason": "an indexed element of the spaces listed in this row",
+        "row": 38
+      },
+      "70:x_2": {
+        "reason": "an indexed element of the spaces listed in this row",
+        "row": 38
+      },
+      "70:x_3": {
+        "reason": "an indexed element of the spaces listed in this row",
+        "row": 38
+      },
+      "70:x_a": {
+        "reason": "an indexed element of the spaces listed in this row",
+        "row": 38
+      }
+    },
+    "source": "7ae8fd26b55ac84ae98cc73a180854be7ae2ef67728698536379939f7453025a"
+  },
+  "source": "7ae8fd26b55ac84ae98cc73a180854be7ae2ef67728698536379939f7453025a",
+  "version": "1.0"
+}

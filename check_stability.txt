@@ -1,0 +1,5 @@
+G2/U(2) [V = R^7]: dim m = 10, Einstein constant 0.375000 -> 3, invariant maps 1, TT 1, TT eigenvalues [-2.0]
+SO(5)/(U(1)xSO(3)) [V = R^5]: dim m = 6, Einstein constant 0.500000 -> 3, invariant maps 1, TT 1, TT eigenvalues [-2.0]
+SO(7)/(U(2)xSO(3)) [V = R^7]: dim m = 14, Einstein constant 0.400000 -> 4, invariant maps 1, TT 1, TT eigenvalues [-2.0]
+SO(9)/(U(3)xSO(3)) [V = R^9]: dim m = 24, Einstein constant 0.357143 -> 5, invariant maps 1, TT 1, TT eigenvalues [-2.0]
+SO(6)/(U(1)xSO(4)) [V = adjoint]: dim m = 8, Einstein constant 0.500000 -> 4, invariant maps 3, TT 1, TT eigenvalues [0.0]

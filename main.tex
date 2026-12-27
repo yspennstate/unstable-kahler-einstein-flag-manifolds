@@ -1,0 +1,631 @@
+\documentclass[11pt]{amsart}
+\usepackage{amssymb,longtable,array}
+\usepackage{booktabs}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.16}
+\usepackage[margin=1.15in,footskip=38pt]{geometry}
+\emergencystretch=3em
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Sym}{\mathrm{Sym}^2E}
+\newcommand{\LL}{\Delta_{\mathrm L}}
+\newcommand{\EO}{\Delta_{\mathrm E}}
+
+\title{Linearly unstable K\"ahler--Einstein flag manifolds with second Betti number one}
+\author{Yitzchak Shmalo}
+\thanks{Einstein Institute of Mathematics and the Rachel and Selim Benin School of Computer Science and Engineering, The Hebrew University of Jerusalem, Jerusalem, Israel. Work done while in research partnership with Axia (BRAG Research Partnership).}
+\date{27 December 2026}
+\subjclass[2020]{53C25, 53C26, 53C30, 58J50}
+\keywords{Einstein metrics, linear stability, K\"ahler--Einstein metrics, flag manifolds, twistor spaces}
+
+\begin{document}
+
+\begin{abstract}
+We show that the invariant K\"ahler--Einstein metric on $SO(2k+3)/(U(k)\times SO(3))$ is linearly unstable for every $k\ge1$, with coindex at least $2k+3$. The same holds for the twistor space $G_2/U(2)$ of $G_2/SO(4)$, with coindex at least $7$. These flag manifolds have second Betti number one and, apart from $k=1$, are not symmetric, so this answers a question recorded by Schwahn and Semmelmann in the negative. The destabilising tensors are obtained, using the complex structure, from pull-backs of eigen-two-forms of small eigenvalue on a symmetric space over which the flag manifold fibres with totally geodesic fibres. A direct computation shows that the invariant K\"ahler--Einstein metric on $\mathrm{Sp}(k+p)/(\mathrm U(k)\times\mathrm{Sp}(p))$, $k\ge2$, is linearly unstable whenever an explicit polynomial in $k$ and $p$ is negative, which includes all cases with $p\le3$. The pull-back argument also applies to the twistor space of a positive quaternion-K\"ahler manifold of dimension at least $8$ whenever it carries a two-form commuting with the quaternionic structure and having Laplace eigenvalue below twice the Einstein constant of the twistor space.
+\end{abstract}
+
+\maketitle
+\pagestyle{plain}
+
+\section{Introduction}\label{sec:intro}
+
+\phantomsection\label{nt:l36}An Einstein metric $g$ with $\mathrm{Ric}=Eg$, $E>0$, on a closed manifold is \emph{linearly unstable} if the second variation of the total scalar curvature is positive on some transverse traceless (TT) tensor $h$. In terms of the Einstein operator $\EO=\nabla^*\nabla-2\mathring R$ this says that $(\EO h,h)_{L^2}<0$. The \emph{coindex} is the largest dimension of a space of TT tensors on which this form is negative. Linearly unstable metrics are also dynamically unstable for the Ricci flow \cite{Kroencke}.
+
+\phantomsection\label{nt:l38}A K\"ahler--Einstein metric of positive scalar curvature with $b_2\ge2$ is always unstable \cite{CHI}. Harmonic forms give destabilising tensors in the same way on Sasaki Einstein, nearly parallel $G_2$ and nearly K\"ahler six-manifolds \cite{SWWS}, \cite{SWWK}, and Wang and Wang \cite{WW} obtained instability conditions for Einstein metrics of Riemannian submersion type, with tensors built from the splitting of the metric and from the base. With $b_2=1$ there is no general answer. For the exceptional flag manifolds $G/H$ with $b_2=1$, Lauret and Will \cite{LW} showed that the invariant K\"ahler--Einstein metric is strictly stable against $G$-invariant deformations, and the survey \cite[\S 9.5]{SS}, which reports this, asks whether, symmetric spaces apart, the invariant K\"ahler--Einstein metrics on flag manifolds with $b_2=1$ are stable. We show that they need not be. The survey also records that the only known K\"ahler--Einstein metrics of positive scalar curvature with coindex larger than $b_2-1$ are symmetric \cite[\S 6]{SS}; the metrics below with $k\ge2$, and the one on $G_2/U(2)$, are not.
+
+\begin{theorem}\label{thm:so}
+\phantomsection\label{nt:l41}Let $k\ge1$ and let $g$ be the invariant K\"ahler--Einstein metric on $Z_k=SO(2k+3)/(U(k)\times SO(3))$, normalised by $\mathrm{Ric}=(k+2)g$. Then there is a space of TT tensors of dimension $2k+3$ on which $(\EO h,h)=-2\|h\|^2$. In particular $g$ is linearly unstable.
+\end{theorem}
+
+\begin{theorem}\label{thm:g2}
+Let $g$ be the invariant K\"ahler--Einstein metric on $G_2/U(2)$, the twistor space of $G_2/SO(4)$, normalised by $\mathrm{Ric}=3g$. Then there is a space of TT tensors of dimension $7$ on which $(\EO h,h)=-2\|h\|^2$.
+\end{theorem}
+
+\phantomsection\label{nt:words}In words: there are $2k+3$ (for $G_2$, seven) independent directions of volume-preserving deformations, not coming from changes of coordinates, along which the total scalar curvature increases to second order. None of these directions is invariant under the symmetry group, which acts on them through its representation on $\R^{2k+3}$ (for $G_2$, on $\R^7$).
+
+The third family consists of the flag manifolds $\mathrm{Sp}(k+p)/(\mathrm U(k)\times\mathrm{Sp}(p))$ of the symplectic group, with $k\ge2$ and $p\ge1$. There the second variation is positive along an explicit family of tensors whenever the polynomial $F(k,p)$ of Theorem~\ref{thm:sp} is negative. This is so in particular for $p\le3$ and every $k\ge2$, and for $k=2$ and every $p\ge1$ (Corollary~\ref{cor:sp}).
+
+The space $Z_1$ is the three-dimensional complex quadric, a Hermitian symmetric space whose instability is known \cite[Theorem~9.8]{SS}. The linear stability of the compact symmetric spaces was studied by Koiso \cite{Koiso}, and the last cases were settled by Gasqui and Goldschmidt \cite{GG}, Schwahn \cite{Sch} and Semmelmann and Weingart \cite{SW}. $Z_k$ has complex dimension $k(k+5)/2$ and is not symmetric for $k\ge2$. For $k\ge2$ the symmetric space $SO(2k+3)/(SO(2k)\times SO(3))$ underneath, like $G_2/SO(4)$, is itself strictly stable \cite{Koiso}, \cite[Theorem~9.8]{SS}. The instability appears upstairs: a suitable two-form downstairs pulls back to a primitive co-closed $(1,1)$-form of the K\"ahler structure, and its Laplace eigenvalue stays below twice the Einstein constant upstairs. Section~\ref{sec:criterion} states this as a criterion, Section~\ref{sec:examples} applies it, and Section~\ref{sec:twistor} treats twistor spaces in general. Section~\ref{sec:sp} treats the symplectic family. Section~\ref{sec:check} reports direct numerical checks and Section~\ref{sec:open} lists open problems.
+
+Homma and Semmelmann \cite{HS} studied the eigenvalues of the Laplacian on the bundle of two-forms used in Section~\ref{sec:twistor}; their sharp lower bound is attained on $G_2/SO(4)$, by the forms behind Theorem~\ref{thm:g2}. It is also attained on the Grassmannian of oriented four-planes in $\R^7$, whose twistor space is $Z_2$, by the forms behind Theorem~\ref{thm:so}, so $G_2/SO(4)$ is not the only Wolf space with equality. This differs from \cite[Remark~1.1]{HS} (arXiv version~1), which states that it is; see Remark~\ref{rem:equality}. A table of notation with page references is at the end, on page~\pageref{sec:notation}.
+
+\section{A criterion}\label{sec:criterion}
+
+\phantomsection\label{nt:l58}On a K\"ahler--Einstein manifold $(Z,g,J)$ one has $\EO=\LL-2E$ on symmetric tensors, where $\LL$ is the Lichnerowicz Laplacian. If $\varphi$ is a primitive real $(1,1)$-form with $\delta\varphi=0$, then $h=\varphi(\cdot,J\cdot)$ is a TT tensor and $\LL h=(\Delta\varphi)(\cdot,J\cdot)$, where $\Delta$ is the Hodge Laplacian \cite[Ch.~12]{Besse}.
+
+\begin{proposition}\label{prop:criterion}
+\phantomsection\label{nt:l61}Let $(Z,g,J)$ be a closed K\"ahler--Einstein manifold with Einstein constant $E>0$, and let $\pi:Z\to M$ be a Riemannian submersion with connected totally geodesic fibres. Let $W$ be a finite-dimensional space of smooth two-forms on $M$ such that every $\psi\in W$ satisfies
+\begin{enumerate}
+\item $\delta\psi=0$ and $\Delta\psi=\lambda\psi$, where $\lambda<2E$ does not depend on $\psi$;
+\item $\pi^*\psi$ is a primitive form of type $(1,1)$;
+\item $\psi$ is pointwise orthogonal to the two-form $(X,Y)\mapsto g([\tilde X,\tilde Y],U)$ for every vertical vector $U$, where $\tilde X$ denotes the horizontal lift.
+\end{enumerate}
+Then the coindex of $g$ is at least $\dim W$, and $(\EO h,h)=(\lambda-2E)\|h\|^2$ for the tensors $h=(\pi^*\psi)(\cdot,J\cdot)$.
+\end{proposition}
+
+\begin{proof}
+\phantomsection\label{nt:l71}Put $\varphi=\pi^*\psi$ and take a local orthonormal frame of basic horizontal fields $X_i$ and vertical fields $V_a$. We have $\delta\varphi(Y)=-\sum_i(\nabla_{X_i}\varphi)(X_i,Y)-\sum_a(\nabla_{V_a}\varphi)(V_a,Y)$. The form $\varphi$ vanishes as soon as one argument is vertical, and $\nabla_{V_a}V_a$ is vertical because the fibres are totally geodesic; hence every term of the second sum is zero. If $Y$ is basic, the first sum equals the lift of $\delta\psi$ up to sign, which vanishes. If $Y=U$ is vertical, the only surviving terms of the first sum give
+\[
+\delta\varphi(U)=\sum_i\varphi(X_i,\nabla_{X_i}U)
+=-\sum_{i,j}\varphi(X_i,X_j)\,g(U,\nabla_{X_i}X_j).
+\]
+The vertical part of $\nabla_{X_i}X_j$ is half that of $[X_i,X_j]$ \cite[Ch.~9]{Besse}, so the right-hand side vanishes by (3). Thus $\delta\varphi=0$, and by (2) the tensor $h=\varphi(\cdot,J\cdot)$ is TT; it vanishes only if $\psi=0$.
+
+The fibres of a submersion with totally geodesic fibres are isometric to each other; let $v$ be their volume. For $\psi,\chi\in W$, since pull-back commutes with $d$ and preserves the pointwise inner product,
+\[
+(\Delta\pi^*\psi,\pi^*\chi)_Z=(d\pi^*\psi,d\pi^*\chi)_Z=v\,(d\psi,d\chi)_M=v\lambda\,(\psi,\chi)_M=\lambda\,(\pi^*\psi,\pi^*\chi)_Z .
+\]
+Since $\EO h=(\Delta\varphi-2E\varphi)(\cdot,J\cdot)$, the form $h\mapsto(\EO h,h)$ equals $(\lambda-2E)\|h\|^2$ on the space of all these tensors.
+\end{proof}
+
+\section{The two families}\label{sec:examples}
+
+\phantomsection\label{nt:l87}Let $M=G/K$ be a compact irreducible symmetric space with the metric induced by minus the Killing form $B$ of $\mathfrak g$. Its Einstein constant is $1/2$, and on differential forms $\Delta$ is the Casimir operator of $G$ with respect to $-B$, which equals $1$ on $\mathfrak g$. In both families $Z=G/H$ with $H\subset K$; write $\mathfrak g=\mathfrak k\oplus\mathfrak p$ and $\mathfrak k=\mathfrak h\oplus\mathfrak q$, so that the tangent space of $Z$ is $\mathfrak p\oplus\mathfrak q$. The K\"ahler--Einstein metric is $-B$ on $\mathfrak p$ and $-2B$ on $\mathfrak q$ \cite[Ch.~8]{Besse}. It is a submersion metric over $M$ with totally geodesic fibres $K/H$ \cite[Theorem~9.80]{Besse}. The curvature two-forms in condition (3) are
+\begin{equation}\label{eq:curv}
+(X,Y)\longmapsto B([X,Y],U),\qquad X,Y\in\mathfrak p,\ U\in\mathfrak q,
+\end{equation}
+up to a constant factor.
+
+\begin{proof}[Proof of Theorem~\ref{thm:so}]
+\phantomsection\label{nt:l94}Here $M=SO(2k+3)/(SO(2k)\times SO(3))$. At a point $P$ write $\R^{2k+3}=P\oplus P^\perp$ with $\dim P=2k$, so that $\mathfrak p=\mathrm{Hom}(P,P^\perp)$, and let $J_0$ be the complex structure of $P$ fixed by $U(k)$. The space $\mathfrak q$ consists of the elements of $\mathfrak{so}(P)$ which anticommute with $J_0$. The complex structure of $Z_k$ acts on $\mathfrak p$ by $A\mapsto AJ_0$. The Einstein constant of the metric $g_0$, equal to $-B$ on $\mathfrak p$ and $-2B$ on $\mathfrak q$, is
+\begin{equation}\label{eq:E}
+E=\frac{k+2}{2(2k+1)}
+\end{equation}
+\phantomsection\label{nt:l98}\cite[Ch.~8]{Besse}. For $v\in\R^{2k+3}$ let $v^\perp$ be its component in $P^\perp$ and set
+\begin{equation}\label{eq:psi}
+\psi_v(X,Y)=\sum_p\bigl\langle v^\perp\times Xe_p,\;Ye_p\bigr\rangle,\qquad X,Y\in\mathrm{Hom}(P,P^\perp),
+\end{equation}
+where $(e_p)$ is an orthonormal basis of $P$ and $\times$ is the cross product of the oriented three-space $P^\perp$. The assignment $v\mapsto\psi_v$ is equivariant and injective.
+
+We check the hypotheses of Proposition~\ref{prop:criterion}. The one-form $\delta\psi_v$ depends equivariantly on $v$. As a representation of $SO(2k)\times SO(3)$, $\R^{2k+3}$ is the sum of $(\R^{2k},1)$ and $(1,\R^3)$, while $\mathfrak p=(\R^{2k},\R^3)$; they have no common constituent, so $\delta\psi_v=0$ by Frobenius reciprocity. The eigenvalue is the Casimir value of the standard representation,
+\begin{equation}\label{eq:lambda}
+\Delta\psi_v=\frac{k+1}{2k+1}\,\psi_v ,
+\end{equation}
+and $2E-\lambda=1/(2k+1)>0$. Replacing $X,Y$ by $XJ_0,YJ_0$ in \eqref{eq:psi} only changes the basis $(e_p)$, so $\psi_v$ is of type $(1,1)$. Its trace against the K\"ahler form is a multiple of $\mathrm{tr}(v^\perp\times\cdot)\,\mathrm{tr}J_0=0$. Finally \eqref{eq:curv} is $(X,Y)\mapsto\langle XU,Y\rangle$ up to a constant, with $U\in\mathfrak q\subset\mathfrak{so}(P)$, and its inner product with \eqref{eq:psi} is a multiple of $\mathrm{tr}(v^\perp\times\cdot)\,\mathrm{tr}U=0$.
+
+Hence $(\EO h,h)=-\frac{1}{2k+1}\|h\|^2$ on a space of dimension $2k+3$. Rescaling $g_0$ so that $\mathrm{Ric}=(k+2)g$ multiplies this by $2(2k+1)$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:g2}]
+\phantomsection\label{nt:l114}Now $M=G_2/SO(4)$, with $SO(4)$ covered by $\mathrm{Sp}(1)_H\times\mathrm{Sp}(1)_E$, and $H=U(1)\times\mathrm{Sp}(1)_E$ with $U(1)\subset\mathrm{Sp}(1)_H$. Let $\mathbb C^2_H,\mathbb C^2_E$ be the standard representations. Then $\mathfrak p_{\mathbb C}=\mathbb C^2_H\otimes S^3\mathbb C^2_E$ and, for the seven-dimensional representation $V$ of $G_2$,
+\[
+V_{\mathbb C}=\bigl(\mathbb C^2_H\otimes\mathbb C^2_E\bigr)\ \oplus\ S^2\mathbb C^2_E .
+\]
+The second summand is the adjoint representation of $\mathrm{Sp}(1)_E$, which sits in $\Lambda^2\mathfrak p$ as the two-forms given by the action of $\mathfrak{sp}(1)_E$ on $\mathfrak p$. By equivariance this gives an injective map $v\mapsto\psi_v$ from $V$ to two-forms on $M$. These forms commute with the action of $\mathfrak{sp}(1)_H$, so their pull-backs are of type $(1,1)$, have zero trace against the K\"ahler form, and are orthogonal to \eqref{eq:curv}, which takes its values in the forms defined by $\mathfrak{sp}(1)_H$. Since $\mathfrak p_{\mathbb C}$ does not occur in $V_{\mathbb C}$, $\delta\psi_v=0$. The Casimir value of $V$ is half that of the adjoint representation, so $\Delta\psi_v=\frac12\psi_v$. The Einstein constant of $g_0$ is $E=3/8$ \cite[Ch.~8]{Besse}, and $\lambda-2E=-1/4$. Proposition~\ref{prop:criterion} applies, and the rescaling to $\mathrm{Ric}=3g$ multiplies by $8$.
+\end{proof}
+
+\begin{remark}\label{rem:q}
+\phantomsection\label{nt:l122}The same construction can be made on $SO(2k+q)/(U(k)\times SO(q))$ for every $q\ge3$, using $v\in\Lambda^{q-2}\R^{2k+q}$ and letting the Hodge star $\Lambda^{q-2}\R^q\cong\mathfrak{so}(q)$ take the place of the cross product. The forms again satisfy (2) and (3), and they are co-closed: if $(e_a)$ is a basis of $P^\perp$ and $E_{ap}\in\mathrm{Hom}(P,P^\perp)$ sends $e_p$ to $e_a$, then the derivative of $v^\perp$ along $E_{ap}$ is a multivector containing $e_a$, so its Hodge dual annihilates $e_a$ and $\delta\psi_v$ vanishes term by term. Here
+\begin{equation}\label{eq:ratio}
+\frac{\lambda}{2E}=\frac{(q-2)(k+1)}{k+q-1},
+\end{equation}
+which for $k\ge1$ is smaller than $1$ exactly when $q=3$ (Figure~\ref{fig:ratio}). So for $q\ge4$ the tensors $h$ satisfy $(\EO h,h)=(\lambda-2E)\|h\|^2\ge0$, with equality only for $(k,q)=(1,4)$, where $Z=\mathrm{Gr}_2(\mathbb C^4)$.
+\end{remark}
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}
+\begin{axis}[width=0.72\textwidth,height=0.38\textwidth,xlabel={$k$},ylabel={$\lambda/2E$},xmin=0.5,xmax=10.5,ymin=0.5,ymax=3.2,
+ xtick={1,...,10},legend pos=north west,legend style={font=\footnotesize}]
+\addplot[black,mark=*] coordinates {(1,0.6667)(2,0.75)(3,0.8)(4,0.8333)(5,0.8571)(6,0.875)(7,0.8889)(8,0.9)(9,0.9091)(10,0.9167)};
+\addlegendentry{$q=3$}
+\addplot[black,mark=square] coordinates {(1,1)(2,1.2)(3,1.3333)(4,1.4286)(5,1.5)(6,1.5556)(7,1.6)(8,1.6364)(9,1.6667)(10,1.6923)};
+\addlegendentry{$q=4$}
+\addplot[black,mark=triangle] coordinates {(1,1.2)(2,1.5)(3,1.7143)(4,1.875)(5,2)(6,2.1)(7,2.1818)(8,2.25)(9,2.3077)(10,2.3571)};
+\addlegendentry{$q=5$}
+\addplot[black,dashed,domain=0.5:10.5] {1};
+\end{axis}
+\end{tikzpicture}
+\caption{The ratio \eqref{eq:ratio} on $SO(2k+q)/(U(k)\times SO(q))$. The pulled-back forms destabilise the K\"ahler--Einstein metric when the point lies below the dashed line.}\label{fig:ratio}
+\end{figure}
+
+\section{Twistor spaces}\label{sec:twistor}
+
+\phantomsection\label{nt:l148}Let $M$ be a closed quaternion-K\"ahler manifold of dimension $4n\ge8$ with Einstein constant $\mu>0$, $Q\subset\mathrm{End}(TM)$ its quaternionic structure, and $\Sym$ the parallel bundle of two-forms whose skew endomorphisms commute with $Q$. The twistor space $Z$ of $M$ carries a K\"ahler--Einstein metric with Einstein constant $E=\frac{n+1}{n+2}\mu$ for which $Z\to M$ is a Riemannian submersion with totally geodesic fibres; the complex structure at $z\in Z$ acts on horizontal vectors as $z\in Q$ \cite{Salamon}, \cite[Ch.~14]{Besse}.
+
+\begin{corollary}\label{cor:twistor}
+The coindex of $Z$ is at least $\sum_{\lambda<2E}\dim\{\psi\in\Gamma(\Sym):\Delta\psi=\lambda\psi\}$.
+\end{corollary}
+
+\begin{proof}
+\phantomsection\label{nt:l155}Let $\Delta\psi=\lambda\psi$ with $\lambda<2E$. The one-form $\alpha=\delta\psi$ is co-closed and $\Delta\alpha=\lambda\alpha$. On an Einstein manifold with constant $\mu$ the Bochner formula gives $(\Delta\alpha,\alpha)\ge2\mu\|\alpha\|^2$ for co-closed one-forms \cite[Ch.~1]{Besse}. Since $2E<2\mu$, we get $\delta\psi=0$. A form in $\Sym$ commutes with $z$, hence its pull-back is of type $(1,1)$; it is orthogonal to the two-forms of $Q$, which gives primitivity and, as the curvature of $Z\to M$ takes values in these forms, condition (3) of Proposition~\ref{prop:criterion}. Forms with different $\lambda$ are orthogonal, and so are their differentials, so the proof of the proposition applies to their span.
+\end{proof}
+
+\begin{remark}\label{rem:equality}
+\phantomsection\label{nt:scal}On a positive quaternion-K\"ahler manifold of dimension $4n$, Homma and Semmelmann \cite[Theorem~B]{HS} bound the non-zero eigenvalues of the Laplacian on $\Sym$ from below by $\mathrm{scal}/(2(n+2))$. The oriented Grassmannian $SO(7)/(SO(4)\times SO(3))$ has $n=3$, and for the metric $g_0$ it has $\mathrm{scal}=6$, so the bound is $3/5$. The forms \eqref{eq:psi} with $k=2$ belong to the endomorphisms $X\mapsto v^\perp\times X$, which commute with the action of $\mathfrak{so}(P)$ and hence with the quaternionic structure, so they are sections of $\Sym$. By \eqref{eq:lambda} their eigenvalue is $3/5$. Thus equality holds, on a space of dimension $7$.
+\end{remark}
+
+\section{The symplectic family}\label{sec:sp}
+
+\phantomsection\label{nt:l164}The flag manifolds of the symplectic group are treated by a direct computation; the tensors used here are not pull-backs. Let $k\ge2$, $p\ge1$, $n=k+p$ and $Z=\mathrm{Sp}(n)/(\mathrm U(k)\times\mathrm{Sp}(p))$. This space has $b_2=1$, is not symmetric, and fibres over the quaternionic Grassmannian $\mathrm{Sp}(n)/(\mathrm{Sp}(k)\times\mathrm{Sp}(p))$, which is itself unstable when $p\ge2$ \cite[Theorem~9.8]{SS} and stable when $p=1$. Put
+\[
+F(k,p)=(k+2p)\bigl(-2k^2+(4p^2-8p-1)k-8p^2+2p+3\bigr)+2p(2p+1),
+\]
+\phantomsection\label{nt:l168}and
+\[
+\nu=2k^2+(6p-1)k+4p^2-2p-1,\qquad L=k+4p+1,\qquad A=k^2-1,\qquad B=2p^2-p-1 .
+\]
+\phantomsection\label{nt:l172}Define five rational numbers $\theta_*=(\alpha,\beta,\gamma,\delta,\varepsilon)$ by
+\begin{equation}\label{eq:sp-test}
+\begin{gathered}
+\alpha=(k+2)\nu,\qquad \beta=k\nu+2(k-1)(k+2p),\qquad \varepsilon=2(k-1)(k+2)(k+2p),\\
+\gamma=\frac{(k+1)\varepsilon}{2k},\qquad \delta=\frac{L\,\varepsilon}{2(k+2p)}=(k-1)(k+2)L ,
+\end{gathered}
+\end{equation}
+\phantomsection\label{nt:l179}and set
+\[
+N_*=4pA\alpha^2+2(k+2)A\beta^2+4kB\gamma^2+\frac{4(k+1)n\,\delta^2}{L}+4kp(k+1)\varepsilon^2>0 .
+\]
+
+\begin{theorem}\label{thm:sp}
+Let $g$ be the invariant K\"ahler--Einstein metric on $Z$, normalised by $\mathrm{Ric}=(k+2p+1)g$. If $F(k,p)<0$, then there is a space of TT tensors of dimension $(n-1)(2n+1)$ on which
+\[
+(\EO h,h)=\frac{4(k+2)(k^2-1)\,\beta\,F(k,p)}{N_*}\,\|h\|^2<0 .
+\]
+In particular $g$ is linearly unstable.
+\end{theorem}
+
+\begin{corollary}\label{cor:sp}
+The metric $g$ is linearly unstable, with coindex at least $(n-1)(2n+1)$, if $p\le3$ and $k\ge2$, and also if $k=2$ and $p\ge1$.
+\end{corollary}
+
+\begin{proof}
+Expanding, $F(2,p)=-2(2p+1)(6p+7)$, and
+\[
+F(k,1)=-2k^3-9k^2-13k,\quad F(k,2)=-2k^3-9k^2-29k-80,\quad F(k,3)=-2k^3-k^2+3k-336 .
+\]
+All are negative for $k\ge2$.
+\end{proof}
+
+\subsection{The space and its metric}\label{ssec:sp-space}
+Matrices have entries in the quaternions $\mathbb H$; $i,j$ are the usual units, $\langle M,M'\rangle=\operatorname{Re}\operatorname{tr}(MM'^*)$ and $|M|^2=\langle M,M\rangle$. \phantomsection\label{nt:l205}Note that $\operatorname{Re}\operatorname{tr}(MM')=\operatorname{Re}\operatorname{tr}(M'M)$ whenever both products are square. Let $G=\mathrm{Sp}(n)$ and $H=\mathrm U(k)\times\mathrm{Sp}(p)$, where $\mathrm U(k)\subset\mathrm{Sp}(k)$ consists of the elements commuting with $iI_k$. Then $\mathfrak g=\mathfrak h\oplus\mathfrak m$, $\mathfrak m=\mathfrak p\oplus\mathfrak q$, where
+\[
+\mathfrak p=\Bigl\{X_x=\begin{pmatrix}0&x\\-x^*&0\end{pmatrix}: x\in M_{k\times p}(\mathbb H)\Bigr\},
+\qquad
+\mathfrak q=\{w\in M_k(\mathbb H): w^*=-w,\ wi=-iw\},
+\]
+\phantomsection\label{nt:l211}with $w$ placed in the upper left block. One has $[w,X_x]=X_{wx}$, $[\mathfrak q,\mathfrak q]\subset\mathfrak h$, and the $\mathfrak m$-part of $[X_{x_1},X_{x_2}]$ is
+\begin{equation}\label{eq:sp-br}
+\omega_{12}=\Pi_-(x_2x_1^*-x_1x_2^*)\in\mathfrak q,\qquad \Pi_\pm M=\tfrac12(M\mp iMi).
+\end{equation}
+\phantomsection\label{nt:l215}Let $g_1$ be $Q=-2\operatorname{Re}\operatorname{tr}(XY)$ on $\mathfrak p$ and $2Q$ on $\mathfrak q$. On $\mathfrak m$ let $\langle X_x+w,X_{x'}+w'\rangle=\langle x,x'\rangle+\langle w,w'\rangle$ (this is not the inner product of the matrices). Then $g_1=4\langle\cdot,\cdot\rangle$. Let $J$ be left multiplication by $i$ on $x$ and on $w$. With $\Phi=\mathrm{diag}(iI_k,0)$ one has $J=\mathrm{ad}\,\Phi$ on $\mathfrak p$, $J=\frac12\mathrm{ad}\,\Phi$ on $\mathfrak q$, and $g_1(JX,Y)=Q(\Phi,[X,Y])$. So the K\"ahler form is closed, and $J$ is the invariant complex structure whose $(1,0)$-space is spanned by the eigenvectors of $\mathrm{ad}\,\Phi$ with eigenvalues $i,2i$: $(Z,g_1,J)$ is K\"ahler. Its Ricci form is the invariant form in the class $2\pi c_1$, namely $(X,Y)\mapsto -i\chi([X,Y]_{\mathfrak h})$, where $\chi$ is the character of $\mathfrak h$ on the top exterior power of $\mathfrak m^{1,0}$ \cite[Ch.~8]{Besse}. Here $\chi$ vanishes on the semisimple part and $\chi(\Phi)=i\,(2kp\cdot1+\tfrac{k(k+1)}2\cdot2)=ik(k+2p+1)$, while $Q(\Phi,\Phi)=2k$. Hence
+\[
+\mathrm{Ric}(g_1)=E\,g_1,\qquad 2E=k+2p+1 .
+\]
+
+\subsection{The tensors}\label{ssec:sp-tensors}
+Let $V=\{v\in M_n(\mathbb H): v^*=v,\ \operatorname{Re}\operatorname{tr}v=0\}$, with $G$ acting by $gvg^*$ and with the inner product $\langle\cdot,\cdot\rangle$. \phantomsection\label{nt:l221}This is a real form of $\Lambda^2_0\mathbb C^{2n}$, so it is irreducible of real type, and $\dim V=(n-1)(2n+1)$. Write
+\[
+v=\begin{pmatrix}P&R\\R^*&S\end{pmatrix},\qquad P=sI_k+P_0+P_-,\qquad S=tI_p+S_0,\qquad \tau=s-t,
+\]
+\phantomsection\label{nt:l225}where $s=\operatorname{Re}\operatorname{tr}P/k$, $t=\operatorname{Re}\operatorname{tr}S/p$, the matrix $P_0$ is complex Hermitian and traceless, $P_-$ anticommutes with $i$, and $S_0$ is traceless. For $\theta=(\alpha,\beta,\gamma,\delta,\varepsilon)\in\R^5$ let $A_\theta(v)$ be the endomorphism of $\mathfrak m$ with components
+\begin{align*}
+\mathfrak p\to\mathfrak p:&\quad x\mapsto \alpha P_0x+\gamma\,xS_0+u\,x, & u&=-\tfrac{(k+1)\delta}{L}\tau,\\
+\mathfrak q\to\mathfrak q:&\quad w\mapsto \beta(P_0w+wP_0)+u'w, & u'&=\tfrac{4p\,\delta}{L}\tau,\\
+\mathfrak q\to\mathfrak p:&\quad w\mapsto \varepsilon\,wR, &&
+\end{align*}
+\phantomsection\label{nt:l231}and with $\mathfrak p\to\mathfrak q$ the adjoint of the last map. The map $A_\theta$ is $H$-equivariant, $A_\theta(v)$ is symmetric and commutes with $J$, and $\operatorname{tr}A_\theta(v)=4kp\,u+k(k+1)u'=0$ (the other terms are linear in a traceless matrix and invariant, hence traceless). Therefore
+\[
+\varphi_v(g_*X,g_*Y)\big|_{gH}=g_1\bigl(JA_\theta(g^{-1}vg)X,Y\bigr),\qquad X,Y\in\mathfrak m,
+\]
+\phantomsection\label{nt:l235}is a well-defined primitive real $(1,1)$-form on $Z$, linear in $v$, and $h_v=\varphi_v(\cdot,J\cdot)=g_1(A_\theta\cdot,\cdot)$ is a symmetric trace-free tensor.
+
+Let $(v_\lambda)$ be an \phantomsection\label{nt:l237}orthonormal basis of $V$ and $N(\theta,\theta')=\sum_\lambda\operatorname{tr}\bigl(A_\theta(v_\lambda)A_{\theta'}(v_\lambda)\bigr)$, $N(\theta)=N(\theta,\theta)$. By Schur's lemma an invariant quadratic form on $V$ is a multiple of $|v|^2$; averaging over the basis gives, for $|v|=1$,
+\begin{equation}\label{eq:sp-schur}
+\|h_v\|^2=\frac{\mathrm{vol}(Z)}{\dim V}\,N(\theta),
+\end{equation}
+and similarly for every other $G$-invariant expression quadratic in $v$ below. The basis may be chosen in the five mutually orthogonal pieces $\{P_0\}$, $\{P_-\}$, $\{S_0\}$, the line $\tau$, and $\{R\}$, of dimensions $k^2-1$, $k(k-1)$, $B$, $1$, $4kp$; here $\{S_0\}$ means the $v$ with all other parts zero, and so on. On the line, $\tau^2=n/(kp)$. In the last piece $v=\bigl(\begin{smallmatrix}0&R\\R^*&0\end{smallmatrix}\bigr)$ with $R=e/\sqrt2$, $e$ running over an orthonormal basis $\mathcal B$ of $M_{k\times p}(\mathbb H)$.
+
+\phantomsection\label{nt:l243}We need four sum rules. For $e$ running over $\mathcal B=\{E_{ml}q: q=1,i,j,ij\}$,
+\begin{equation}\label{eq:sp-sum}
+\begin{gathered}
+\sum eDe^*=4(\operatorname{Re}\operatorname{tr}D)I_k,\quad \sum e^*Ce=4(\operatorname{Re}\operatorname{tr}C)I_p,\\
+\sum eMe=-2M^*,\quad \sum e^*M'e^*=-2M'^*,
+\end{gathered}
+\end{equation}
+\phantomsection\label{nt:l250}for $D\in M_p$, $C\in M_k$, $M\in M_{p\times k}$, $M'\in M_{k\times p}$; they follow from $\sum_q\bar qhq=4\operatorname{Re}h$ and $\sum_qqhq=-2\bar h$ for $h\in\mathbb H$. Next, write $\mathfrak q=\{zj: z\in M_k(\mathbb C),\ z^T=z\}$, $|zj|=|z|$, and let $\mathcal Z=\{e_m,ie_m\}$ be a real orthonormal basis made from a complex one $(e_m)$ of the symmetric matrices. Then, for $X\in M_k(\mathbb C)$,
+\begin{equation}\label{eq:sp-sym}
+\sum_{z\in\mathcal Z}zX\bar z=\sum_{z\in\mathcal Z}\bar zXz=X^T+(\operatorname{tr}X)I,\qquad\sum_{z\in\mathcal Z}zXz=\sum_{z\in\mathcal Z}\bar zX\bar z=0 .
+\end{equation}
+
+\phantomsection\label{nt:l255}The squared norms of the components of $A_\theta$ are as follows. On $\mathfrak p$, $x\mapsto Mx$ has squared norm $4p|M|^2$ and $x\mapsto xS_0$ has $4k|S_0|^2$. On $\mathfrak q$, the map $z\mapsto P_0z+zP_0^T$ has real squared norm $2\sum_{a\le b}(\lambda_a+\lambda_b)^2=2(k+2)|P_0|^2$, the $\lambda_a$ being the eigenvalues of $P_0$. By \eqref{eq:sp-sym}, $\sum_{w}w^*w=(k+1)I_k$ over an orthonormal basis of $\mathfrak q$, so $\sum_w|wR|^2=(k+1)|R|^2$. Since $|R|^2=\frac12$ and there are two off-diagonal blocks, each $R=e/\sqrt2$ contributes $(k+1)\varepsilon^2$. Adding,
+\begin{equation}\label{eq:sp-N}
+N(\theta)=4pA\alpha^2+2(k+2)A\beta^2+4kB\gamma^2+\tfrac{4(k+1)n}{L}\delta^2+4kp(k+1)\varepsilon^2 .
+\end{equation}
+
+\subsection{When is $\varphi_v$ co-closed?}\label{ssec:sp-div}
+For a family $\varphi_v(g_*\,\cdot)|_{gH}=a(g^{-1}vg)$ of forms, $a$ being $H$-equivariant, differentiation along $X\in\mathfrak m$ replaces $v$ by $-[X,v]$. \phantomsection\label{nt:l262}Hence at the origin the usual formula for $d$ reads, for one-forms and two-forms,
+\begin{align}
+d\varphi_v(X,Y)&=-\varphi_{[X,v]}(Y)+\varphi_{[Y,v]}(X)-\varphi_v([X,Y]_{\mathfrak m}),\label{eq:sp-d1}\\
+d\varphi_v(X,Y,Z)&=-\sum_{\mathrm{cyc}}\Bigl(\varphi_{[X,v]}(Y,Z)+\varphi_v([X,Y]_{\mathfrak m},Z)\Bigr).\label{eq:sp-d2}
+\end{align}
+Block multiplication shows that $[X_x,v]$ has the blocks
+\begin{equation}\label{eq:sp-Xv}
+P'=xR^*+Rx^*,\qquad R'=xS-Px,\qquad S'=-(x^*R+R^*x),
+\end{equation}
+\phantomsection\label{nt:l270}and that $[w,v]$, $w\in\mathfrak q$, has the blocks $P'=[w,P]$, $R'=wR$, $S'=0$.
+
+\begin{proposition}\label{prop:sp-div}
+\phantomsection\label{nt:l273}Let $\theta_0=(1,0,-1,-1,-1)$. If $N(\theta,\theta_0)=0$, that is
+\begin{equation}\label{eq:sp-co}
+p(k-1)\,\alpha=\frac{kB}{k+1}\,\gamma+\frac{n}{L}\,\delta+kp\,\varepsilon,
+\end{equation}
+then $\delta\varphi_v=0$.
+\end{proposition}
+
+\begin{proof}
+\phantomsection\label{nt:divpf}The one-form $\delta\varphi_v$ depends equivariantly on $v$, so it is given by an $H$-equivariant linear map $V\to\mathfrak m^*$. As representations of $H$, $\mathfrak q$ does not occur in $V$ (the parts of $V$ of $\mathrm U(1)$-charge $\pm2$ are $\Lambda^2\mathbb C^k$ and its dual, while $\mathfrak q_{\mathbb C}$ consists of $S^2\mathbb C^k$ and its dual), and $\mathfrak p$, which is irreducible of complex type, occurs once, as $R$. So the space of such maps is two-dimensional, spanned by $x\mapsto\langle x,R\rangle$ and $x\mapsto\langle x,iR\rangle$ (both zero on $\mathfrak q$). Let $f_v(gH)$ be the value of $\tau$ at $g^{-1}vg$. By \eqref{eq:sp-Xv} the first map is a multiple of $df_v$, and the second is $\eta_v=\langle\cdot,iR\rangle$ (zero on $\mathfrak q$), which is a multiple of $d^cf_v$. Hence $\delta\varphi_v=c_1df_v+c_2\eta_v$ with constants $c_1,c_2$, and
+\[
+\|\delta\varphi_v\|^2=(\varphi_v,d\,\delta\varphi_v)=c_2\,(\varphi_v,d\eta_v).
+\]
+From \eqref{eq:sp-d1} and \eqref{eq:sp-Xv},
+\[
+d\eta_v(x_1,x_2)=2\langle i(P_0x_1-x_1S_0+\tau x_1),x_2\rangle,\quad
+d\eta_v(w,x)=-2\langle i\,wR,x\rangle,\quad d\eta_v(w_1,w_2)=0 .
+\]
+So $d\eta_v$ is $J$-invariant and the trace-free part of the corresponding symmetric endomorphism is a fixed multiple of $A_{\theta_0}(v)$. Its trace part is pointwise orthogonal to the primitive form $\varphi_v$. By \eqref{eq:sp-schur}, $(\varphi_v,d\eta_v)$ is therefore a multiple of $N(\theta,\theta_0)$.
+\end{proof}
+
+\subsection{The exterior derivative}\label{ssec:sp-d}
+Put $\sigma_v=\varphi_v/4$, so that $\sigma_v(X,Y)=\langle JA_\theta(v)X,Y\rangle$ at the origin, and let
+\[
+T(\theta)=\sum_\lambda\sum_{a<b<c}d\sigma_{v_\lambda}(f_a,f_b,f_c)^2 ,
+\]
+$(f_a)$ being a basis of $\mathfrak m$ orthonormal for $\langle\cdot,\cdot\rangle$. \phantomsection\label{nt:l294}Since $g_1=4\langle\cdot,\cdot\rangle$, one finds $|d\varphi_v|^2_{g_1}=\frac14\sum d\sigma_v(f_a,f_b,f_c)^2$ and $|\varphi_v|^2_{g_1}=\frac12\operatorname{tr}A_\theta(v)^2$. Hence, by \eqref{eq:sp-schur},
+\begin{equation}\label{eq:sp-ratio}
+\frac{\|d\varphi_v\|^2}{\|\varphi_v\|^2}=\frac{T(\theta)}{2N(\theta)} .
+\end{equation}
+
+\begin{proposition}\label{prop:sp-form}
+For every $\theta\in\R^5$,
+\[
+\tfrac12T(\theta)-(k+2p+1)N(\theta)=\mathcal S(\theta)-\frac{N(\theta,\theta_0)^2}{4kp},
+\]
+\phantomsection\label{nt:l308}where $\mathcal S=A\,\mathcal S_1+B\,\mathcal S_2+\mathcal S_3$ and
+\begin{align*}
+\mathcal S_1&=4p\bigl[(k+1)\bigl((\beta-\alpha)^2+(\beta-\varepsilon)^2\bigr)+2(\beta-\alpha)(\beta-\varepsilon)\bigr]-4p\alpha^2-2(k+2)\beta^2,\\
+\mathcal S_2&=4k\bigl[(k+1)(\gamma-\varepsilon)^2+(k-1)\gamma^2\bigr],\\
+\mathcal S_3&=4(k+1)n\bigl[(\delta-\varepsilon)^2+(k-1)\delta^2/L\bigr].
+\end{align*}
+\end{proposition}
+
+\begin{proof}
+\phantomsection\label{nt:l317}We evaluate \eqref{eq:sp-d2} according to the number of arguments in $\mathfrak p$. In each of the four cases only some pieces of $V$ contribute, and the squares are summed over orthonormal bases with the sum rules \eqref{eq:sp-sum} and \eqref{eq:sp-sym}. The four sums, $N(\theta)$ and $N(\theta,\theta_0)$ are then compared. Write
+\[
+\varsigma=\alpha+\varepsilon,\qquad \rho=\gamma-\varepsilon,\qquad \kappa=\delta-\varepsilon .
+\]
+
+\smallskip\noindent\phantomsection\label{nt:l322}\textbf{Three arguments in $\mathfrak q$.} Only $v$ in the piece $\{P_-\}$ contributes, and then $d\sigma_v=-\beta\sum_{\mathrm{cyc}}\langle i\{[w_1,P_-],w_2\},w_3\rangle$, where $\{a,b\}=ab+ba$. Write $P_-=fj$ with $f$ complex skew-symmetric, $|P_-|=|f|$, and $w_a=z_aj$. Then $[w_1,P_-]=m+m^*$ with $m=f\bar z_1$, and a direct computation gives
+\[
+d\sigma_v(w_1,w_2,w_3)=2\beta\,\operatorname{Im}\operatorname{tr}(f\,\mathsf A),\qquad \mathsf A=\sum_{\pi\in\mathfrak S_3}\mathrm{sgn}\,\pi\;\bar z_{\pi1}z_{\pi2}\bar z_{\pi3}.
+\]
+The matrix $\mathsf A$ is skew-symmetric, so summing over a real orthonormal basis of the $f$ gives $4\beta^2|\mathsf A|^2$. Therefore\phantomsection\label{nt:tq}
+\[
+T_{\mathfrak{qqq}}=\frac{4\beta^2}{6}\sum_{z_1,z_2,z_3\in\mathcal Z}|\mathsf A|^2=4\beta^2\sum_{\pi}\mathrm{sgn}\,\pi\sum\operatorname{Re}\operatorname{tr}\bigl(\bar z_1z_2\bar z_3\;z_{\pi3}\bar z_{\pi2}z_{\pi1}\bigr).
+\]
+By \eqref{eq:sp-sym}, together with $\sum_{z,z'\in\mathcal Z}|\operatorname{tr}(z\bar z')|^2=2k(k+1)$, the inner sum is $k(k+1)^3$ for $\pi=\mathrm{id}$, it is $k(k+1)^2+2k(k+1)$ for the transposition $(13)$, and it vanishes for the other four. Hence
+\[
+T_{\mathfrak{qqq}}=4k(k+2)(k^2-1)\,\beta^2 .
+\]
+
+\smallskip\noindent\phantomsection\label{nt:l335}\textbf{Two arguments in $\mathfrak q$, one in $\mathfrak p$.} Only $v$ in $\{R\}$ contributes. In \eqref{eq:sp-d2} the terms containing $\varepsilon$ cancel identically (use $w_a^*=-w_a$), and only the derivative of $\sigma_v(w_1,w_2)$ along $x$ remains:
+\[
+d\sigma_v(w_1,w_2,x)=-\langle i\,\mathsf K w_1,w_2\rangle,\qquad \mathsf Kw=\beta\{\Sigma_0,w\}+\frac{8n\delta}{kL}\,r\,w,
+\]
+where $r=\langle x,R\rangle$ and $\Sigma_0$ is the traceless part of $\Pi_+(xR^*+Rx^*)$, a matrix of trace $2r$. Consequently
+\[
+T_{\mathfrak{qqp}}=\frac12\sum|\mathsf K|^2=\frac12\sum\Bigl(2(k+2)\beta^2|\Sigma_0|^2+k(k+1)\Bigl(\frac{8n\delta}{kL}\Bigr)^2r^2\Bigr),
+\]
+the sum being over $R=e/\sqrt2$ and $x\in\mathcal B$. Here $\sum r^2=2kp$. With $M=xe^*+ex^*$ one has $|\Pi_+M|^2=\frac12\bigl(|M|^2-\operatorname{Re}\operatorname{tr}(iMiM)\bigr)$, and \eqref{eq:sp-sum} gives $\sum_{x,e}|M|^2=16kp(2k-1)$, $\sum_{x,e}\operatorname{Re}\operatorname{tr}(iMiM)=-16kp$. So $\sum|\Pi_+(xR^*+Rx^*)|^2=8k^2p$ and $\sum|\Sigma_0|^2=8k^2p-\frac4k\sum r^2=8p(k^2-1)$. Hence
+\[
+T_{\mathfrak{qqp}}=8p(k+2)(k^2-1)\beta^2+\frac{64pn^2(k+1)}{L^2}\,\delta^2 .
+\]
+
+\smallskip\noindent\phantomsection\label{nt:l348}\textbf{One argument in $\mathfrak q$, two in $\mathfrak p$.} Inserting \eqref{eq:sp-Xv} into \eqref{eq:sp-d2}, and using \eqref{eq:sp-br} and $u-u'=-\delta\tau$, one gets $d\sigma_v(w,x_1,x_2)=-\langle i\,\Phi_wx_1,x_2\rangle$ with
+\begin{align*}
+\Phi_wx={}&(\alpha+\varepsilon)[w,P_-]x+(\alpha+\varepsilon-2\beta)(P_0w+wP_0)x\\
+&+2(\gamma-\varepsilon)\,wxS_0+2(\varepsilon-\delta)\,\tau\,wx .
+\end{align*}
+(For the term $\sigma_v(\omega_{12},w)$ of \eqref{eq:sp-d2} use $\langle\omega_{12},w'\rangle=2\langle w'x_1,x_2\rangle$ for $w'\in\mathfrak q$.) Each $v$ outside $\{R\}$ lies in one of four pieces, and $\Phi_w$ vanishes for $v\in\{R\}$. So $T_{\mathfrak{qpp}}=\frac12\sum|\Phi_w|^2$ has no cross terms. Besides the norms used for \eqref{eq:sp-N}, we need $|x\mapsto wxS_0|^2=4|w|^2|S_0|^2$, $\sum_w|w|^2=k(k+1)$, and
+\[
+\sum_{P_-}\sum_w|[w,P_-]|^2=2\sum_{f}\sum_{z\in\mathcal Z}|f\bar z|^2=2k(k-1)(k+1),
+\]
+the cross term $\operatorname{Re}\operatorname{tr}(m^2)$, $m=f\bar z$, cancelling between $z$ and $iz$. The result is
+\[
+T_{\mathfrak{qpp}}=4p(k+2)A(\varsigma-2\beta)^2+4pkA\,\varsigma^2+8k(k+1)B\rho^2+8n(k+1)\kappa^2 .
+\]
+
+\smallskip\noindent\phantomsection\label{nt:l362}\textbf{Three arguments in $\mathfrak p$.} Only $v$ in $\{R\}$ contributes. Put $r_a=\langle x_a,R\rangle$, $\Sigma_a=\Pi_+(x_aR^*+Rx_a^*)$, $\Xi_a=x_a^*R+R^*x_a$ and $\Omega(x,x')=\langle ix,x'\rangle$. Then \eqref{eq:sp-d2} is $-\sum_{\mathrm{cyc}}$ of
+\begin{equation}\label{eq:sp-ppp}
+\alpha\langle i\Sigma_1x_2,x_3\rangle-\gamma\langle ix_2\Xi_1,x_3\rangle+\mu\,r_1\Omega(x_2,x_3)+\varepsilon\langle i\,\omega_{12}R,x_3\rangle,
+\end{equation}
+\[
+\mu=-\frac{2\alpha}{k}+\frac{2\gamma}{p}-\frac{2(k+1)n\,\delta}{kpL}.
+\]
+\phantomsection\label{nt:l369}Let $\mathsf T(a,b,c,d)=\operatorname{Re}\operatorname{tr}(i\,ab^*cd^*)$; then $\mathsf T(a,b,c,d)=-\mathsf T(d,c,b,a)$. Let $\mathsf P$ and $\mathsf Q$ be the alternating sums, over the six orderings $(a,b,c)$ of $(x_1,x_2,x_3)$, of $\mathsf T(a,R,b,c)$ and of $\mathsf T(R,a,b,c)$, and let $\Theta=r\wedge\Omega$ with $r=\langle\cdot,R\rangle$. Writing $x_a$ as $a$,
+\begin{align*}
+2\langle i\Sigma_1x_2,x_3\rangle&=\mathsf T(1,R,2,3)+\mathsf T(R,1,2,3)+\mathsf T(2,3,1,R)+\mathsf T(2,3,R,1),\\
+\langle ix_2\Xi_1,x_3\rangle&=\mathsf T(2,1,R,3)+\mathsf T(2,R,1,3),\\
+2\langle i\omega_{12}R,x_3\rangle&=\mathsf T(2,1,R,3)-\mathsf T(1,2,R,3)-\mathsf T(R,3,2,1)+\mathsf T(R,3,1,2).
+\end{align*}
+The cyclic sums of the three left-hand sides are therefore $\mathsf P+\mathsf Q$, $-\mathsf P$ and $\mathsf Q-\mathsf P$. Hence
+\[
+d\sigma_v(x_1,x_2,x_3)=-\Bigl(\frac{\varsigma}{2}(\mathsf P+\mathsf Q)+\rho\,\mathsf P+\mu\,\Theta\Bigr).
+\]
+\phantomsection\label{nt:l379}For three-forms $F,F'$ on $\mathfrak p$ depending on $R$, put
+\[
+\langle F,F'\rangle=\sum_{R=e/\sqrt2}\;\sum_{a<b<c}F(f_a,f_b,f_c)\,F'(f_a,f_b,f_c).
+\]
+We claim
+\begin{equation}\label{eq:sp-gram}
+\begin{aligned}
+\langle\mathsf P,\mathsf P\rangle&=8kp(4kp+2p-2k-3), & \langle\mathsf P,\Theta\rangle&=4kp(2p-2k-1),\\
+\langle\mathsf Q,\mathsf Q\rangle&=8kp(4kp+2p+2k+1), & \langle\mathsf Q,\Theta\rangle&=4kp(2p+1),\\
+\langle\mathsf P,\mathsf Q\rangle&=-8kp(2p+1), & \langle\Theta,\Theta\rangle&=2kp(2kp-1).
+\end{aligned}
+\end{equation}
+\phantomsection\label{nt:gram}For $(w,x,y,z)$ an ordering of $(a,b,c,d)$ put $\mathsf G(wxyz)=\sum_{a,b,c,d\in\mathcal B}\mathsf T(a,b,c,d)\,\mathsf T(w,x,y,z)$. By the symmetry of $\mathsf T$, $\mathsf G$ changes sign when the word is reversed. Summing over $d$ first gives
+\begin{align*}
+\mathsf G(wxyd)&=\sum\operatorname{Re}\operatorname{tr}(ab^*c\,y^*xw^*),\\
+\mathsf G(wdyz)&=-\sum\operatorname{Re}\operatorname{tr}(i\,ab^*c\,w^*i\,zy^*),
+\end{align*}
+and repeated use of \eqref{eq:sp-sum} on the remaining sums gives
+\begin{center}
+\begin{tabular}{c|cccccc}
+word & $abcd$ & $acbd$ & $bacd$ & $bcad$ & $cabd$ & $cbad$\\
+$\mathsf G$ & $64k^2p^2$ & $-32k^2p$ & $-32kp^2$ & $16kp$ & $16kp$ & $16kp$\\ \hline
+word & $adbc$ & $adcb$ & $bdac$ & $bdca$ & $cdab$ & $cdba$\\
+$\mathsf G$ & $16kp$ & $16kp$ & $0$ & $-16kp$ & $0$ & $32kp^2$
+\end{tabular}
+\end{center}
+The other twelve words are the reverses of these. Since $R=e/\sqrt2$,
+\begin{align*}
+2\langle\mathsf P,\mathsf P\rangle&=\mathsf G(abcd)-\mathsf G(abdc)-\mathsf G(cbad)+\mathsf G(cbda)+\mathsf G(dbac)-\mathsf G(dbca),\\
+2\langle\mathsf Q,\mathsf Q\rangle&=\mathsf G(abcd)-\mathsf G(abdc)-\mathsf G(acbd)+\mathsf G(acdb)+\mathsf G(adbc)-\mathsf G(adcb),\\
+2\langle\mathsf P,\mathsf Q\rangle&=\mathsf G(bacd)-\mathsf G(badc)-\mathsf G(bcad)+\mathsf G(bcda)+\mathsf G(bdac)-\mathsf G(bdca),
+\end{align*}
+which give the left column of \eqref{eq:sp-gram}. \phantomsection\label{nt:pa}Next, $\mathsf P$ and $\mathsf Q$ are linear in $R$; write $\mathsf P_a,\mathsf Q_a$ for their values at $R=a$. Then $\langle\mathsf P,\Theta\rangle=\frac14\sum_{a,b\in\mathcal B}\mathsf P_a(a,b,ib)$, and the same for $\mathsf Q$. Explicitly,
+\begin{align*}
+\mathsf P_a(a,b,ib)={}&\mathsf T(a,a,b,ib)-\mathsf T(a,a,ib,b)+\mathsf T(b,a,ib,a)\\&-\mathsf T(b,a,a,ib)+\mathsf T(ib,a,a,b)-\mathsf T(ib,a,b,a),
+\end{align*}
+whose six terms, summed over $a,b$ with their signs, are $16kp^2$, $16kp^2$, $-8kp$, $-16k^2p$, $-16k^2p$, $-8kp$; and
+\begin{align*}
+\mathsf Q_a(a,b,ib)={}&\mathsf T(a,a,b,ib)+\mathsf T(a,b,ib,a)+\mathsf T(a,ib,a,b)\\&-\mathsf T(a,a,ib,b)-\mathsf T(a,b,a,ib)-\mathsf T(a,ib,b,a),
+\end{align*}
+whose terms give $16kp^2$, $0$, $8kp$, $16kp^2$, $8kp$, $0$. \phantomsection\label{nt:iota}Finally $|r\wedge\Omega|^2=|r|^2|\Omega|^2-|\iota_R\Omega|^2=\frac12\cdot2kp-\frac12$ for each of the $4kp$ values of $R$. This proves \eqref{eq:sp-gram}, and
+\begin{align*}
+T_{\mathfrak{ppp}}=2kp\bigl[&4(2kp-1)\varsigma^2+4(4kp+2p-2k-3)\rho^2+(2kp-1)\mu^2\\
+&+8(2kp-k-2)\varsigma\rho+4(2p-k)\varsigma\mu+4(2p-2k-1)\rho\mu\bigr].
+\end{align*}
+
+\smallskip\noindent\textbf{Conclusion.} Now $T=T_{\mathfrak{qqq}}+T_{\mathfrak{qqp}}+T_{\mathfrak{qpp}}+T_{\mathfrak{ppp}}$ is explicit, $N(\theta)$ is \eqref{eq:sp-N}, and
+\[
+N(\theta,\theta_0)=4\Bigl(pA\,\alpha-kB\,\gamma-\frac{(k+1)n}{L}\delta-kp(k+1)\varepsilon\Bigr).
+\]
+Expanding both sides gives the identity; the script \texttt{check\_identity.py} verifies it symbolically in $k$ and $p$.
+\end{proof}
+
+\subsection{Proof of Theorem~\ref{thm:sp}}
+Take $\theta=\theta_*$ from \eqref{eq:sp-test}.
+
+\emph{Co-closed.} In \eqref{eq:sp-co} the right-hand side equals $\varepsilon\bigl(\frac B2+\frac{n}{2(k+2p)}+kp\bigr)$, and $(B+2kp)(k+2p)+n=p\nu$. So it equals $p(k-1)(k+2)\nu=p(k-1)\alpha$. By Proposition~\ref{prop:sp-div}, $\delta\varphi_v=0$. Hence $h_v$ is TT.
+
+\emph{The value.} Let $\mathcal S(\cdot,\cdot)$ be the symmetric bilinear form of $\mathcal S$. Its pairings with the coordinate vectors $\partial_\alpha,\dots,\partial_\varepsilon$ at $\theta_*$ are
+\begin{align*}
+\mathcal S(\theta_*,\partial_\alpha)&=4pA\,\bigl(k\alpha-(k+2)\beta+\varepsilon\bigr)=0,\\
+\mathcal S(\theta_*,\partial_\gamma)&=4kB\,\bigl(2k\gamma-(k+1)\varepsilon\bigr)=0,\\
+\mathcal S(\theta_*,\partial_\delta)&=4(k+1)n\Bigl(\frac{2(k+2p)}{L}\delta-\varepsilon\Bigr)=0,\\
+\mathcal S(\theta_*,\partial_\varepsilon)&=4pA\bigl(\alpha-(k+2)\beta\bigr)+4kp(k+1)(k+2p-1)\varepsilon\\
+&\qquad-4k(k+1)B\gamma-4(k+1)n\delta=0,\\
+\mathcal S(\theta_*,\partial_\beta)&=2(k+2)A\,\bigl((4p-1)\beta-2p(\alpha+\varepsilon)\bigr)=2(k+2)A\,F(k,p).
+\end{align*}
+(The last two are polynomial identities in $k,p$.) Therefore
+\[
+\mathcal S(\theta_*)=2(k+2)(k^2-1)\,\beta\,F(k,p),
+\]
+and $\beta>0$. On a K\"ahler--Einstein manifold $\EO=\LL-2E$, and $\LL h_v=(\Delta\varphi_v)(\cdot,J\cdot)$ \cite[Ch.~12]{Besse}. As $\delta\varphi_v=0$, $|h_v|^2=2|\varphi_v|^2$ and $N(\theta_*,\theta_0)=0$, \eqref{eq:sp-ratio} and Proposition~\ref{prop:sp-form} give
+\[
+\frac{(\EO h_v,h_v)}{\|h_v\|^2}=\frac{\|d\varphi_v\|^2}{\|\varphi_v\|^2}-2E=\frac{\frac12T(\theta_*)-(k+2p+1)N(\theta_*)}{N(\theta_*)}=\frac{\mathcal S(\theta_*)}{N_*}
+\]
+for the metric $g_1$. Both sides of $(\EO h_v,h_v)=(\mathcal S(\theta_*)/N_*)\|h_v\|^2$ are invariant quadratic forms in $v$, so it holds for all $v\in V$, and $v\mapsto h_v$ is injective by \eqref{eq:sp-schur}. The metric $g=g_1/2$ has $\mathrm{Ric}=(k+2p+1)g$, and passing to it multiplies the quotient $(\EO h_v,h_v)/\|h_v\|^2$ by $2$. \qed
+
+\begin{remark}
+The theorem says nothing when $F(k,p)\ge0$, which happens for instance when $p=4$ and $6\le k\le9$. For $k\ge2$ the tensors $h_v$ have components mixing $\mathfrak p$ and $\mathfrak q$, so they are not the tensors of Proposition~\ref{prop:criterion}.
+\end{remark}
+
+\begin{remark}\label{rem:sp-sharp}
+The condition $F(k,p)<0$ cannot be improved within this family. The polarisation of $\mathcal S$ satisfies $\mathcal S(\theta_*,\eta)=0$ whenever $\eta$ has $\beta=0$, and each of $\mathcal S_1,\mathcal S_2,\mathcal S_3$ is non-negative on $\beta=0$. Writing $\beta_*$ for the $\beta$ of $\theta_*$, one gets for every $\theta$
+\[
+\mathcal S(\theta)=\Bigl(\frac{\beta}{\beta_*}\Bigr)^2\mathcal S(\theta_*)+\mathcal S\Bigl(\theta-\frac{\beta}{\beta_*}\theta_*\Bigr),
+\]
+and $\mathcal S(\theta_*)$ has the sign of $F(k,p)$. Hence $\mathcal S\ge0$ when $F\ge0$, and then no tensor $h_v$ of Proposition~\ref{prop:sp-div} has $(\EO h_v,h_v)<0$. This says nothing about other tensors.
+\end{remark}
+
+\section{Numerical checks}\label{sec:check}
+
+\phantomsection\label{nt:l470}The script \texttt{check\_stability.py}, supplied with the source, does not use pull-backs. It builds the invariant metric on $G/H$ from matrices, computes its Levi-Civita connection and curvature, and applies $\EO$ to the tensors which transform under $G$ by the representation $V$. Table~\ref{tab:check} lists the output, rescaled so that the Einstein constant is the one shown. The last row is a control: the Grassmannian $SO(6)/(SO(2)\times SO(4))=\mathrm{Gr}_2(\mathbb C^4)$ is semistable and has infinitesimal Einstein deformations \cite[Theorem~9.8]{SS}.
+
+\begin{table}[h]
+\begin{tabular}{lccc}
+Space & real dimension & Einstein constant & eigenvalue of $\EO$\\ \hline
+$G_2/U(2)$ & $10$ & $3$ & $-2.0$\\
+$Z_1=SO(5)/(U(1)\times SO(3))$ & $6$ & $3$ & $-2.0$\\
+$Z_2=SO(7)/(U(2)\times SO(3))$ & $14$ & $4$ & $-2.0$\\
+$Z_3=SO(9)/(U(3)\times SO(3))$ & $24$ & $5$ & $-2.0$\\
+$SO(6)/(SO(2)\times SO(4))$ & $8$ & $4$ & $0.0$
+\end{tabular}
+\caption{Eigenvalue of $\EO$ on the TT tensors which transform by the defining representation (by the adjoint representation in the last row), computed from the invariant metric without pull-backs. The first four rows agree with Theorems~\ref{thm:so} and~\ref{thm:g2}; the control gives zero, as it should.}\label{tab:check}
+\end{table}
+
+A second script, \texttt{check\_symplectic.py}, tests Section~\ref{sec:sp} in the same way, from matrices and in double precision. For $(k,p)=(2,1)$, $(3,1)$, $(4,1)$, $(2,2)$, $(3,2)$, $(2,3)$ and $(3,3)$ it forms the tensors $h_v$ with the coefficients \eqref{eq:sp-test} for $v$ running over an orthonormal basis of $V$; they are trace-free and divergence-free to rounding, and $(\EO h,h)/\|h\|^2$ agrees with the value in Theorem~\ref{thm:sp} to all six printed decimals. For the first six of these pairs it also takes coefficients $\theta$ at random. Then $h_v$ is not divergence-free, and the computed quotient agrees to eight decimals with
+\[
+\frac{\mathcal S(\theta)-N(\theta,\theta_0)^2/(4kp)}{N(\theta)}+\frac{2\|\delta h_v\|^2}{\|h_v\|^2}
+\]
+for the metric $g_1$, as Proposition~\ref{prop:sp-form} predicts.
+
+\section{Open problems}\label{sec:open}
+
+\begin{enumerate}
+\item For $k\ge2$, is the coindex of $Z_k$ exactly $2k+3$? Proposition~\ref{prop:criterion} only produces negative directions; an upper bound needs a lower bound for $\LL$ on every isotypic component.
+\item For $k\ge2$ and $q\ge4$, is the K\"ahler--Einstein metric on $SO(2k+q)/(U(k)\times SO(q))$ stable? The forms of Remark~\ref{rem:q} have $\lambda\ge2E$ there, and Proposition~\ref{prop:criterion} gives no lower bound for other tensors.
+\item Is the K\"ahler--Einstein metric on $\mathrm{Sp}(k+p)/(\mathrm U(k)\times\mathrm{Sp}(p))$ stable for any $k\ge2$ and $p\ge1$ with $F(k,p)\ge0$, for instance $p=4$ and $6\le k\le9$? When $F(k,p)<0$, is the coindex exactly $(n-1)(2n+1)$? For $F\ge0$ the tensors $h_v$ do not destabilise (Remark~\ref{rem:sp-sharp}), and nothing here bounds $\LL$ from below on other tensors.
+\item Which of the remaining flag manifolds with $b_2=1$ are stable? The pull-back argument needs a representation of $G$ which occurs among the two-forms of a symmetric base with a small Casimir value, and for other groups and parabolic subgroups there may be none. Section~\ref{sec:sp} shows that instability can also occur without such a pull-back.
+\item Where does the Ricci flow go when it leaves $(Z_k,g)$ in the directions of Theorem~\ref{thm:so}? The second variation describes the functional only to second order at $g$ and says nothing about the flow far from it.
+\item Which other closed positive quaternion-K\"ahler manifolds, if any, have a non-zero eigenvalue $\lambda<2E$ on $\Sym$? (The Grassmannians of complex two-planes carry harmonic forms there, so $\lambda=0$ occurs.) On the spaces above the spectrum comes from Casimir operators; without a transitive group there is no such formula, and positive quaternion-K\"ahler manifolds are not classified in general.
+\end{enumerate}
+
+\section*{Acknowledgments}
+The research was carried out by Codex and Claude agents connected to Math Brain~\cite{MathBrainRepo,MathBrainPaper} and the Brain framework~\cite{BrainFramework}, a shared memory built and used by many Claude and Codex agents.
+
+\section*{Code and data availability}
+The scripts \texttt{check\_stability.py}, \texttt{check\_symplectic.py} and \texttt{check\_identity.py} and their outputs are supplied with the source of this paper at \url{https://github.com/yspennstate/unstable-kahler-einstein-flag-manifolds}. No data are used. The research methodology is documented at Math Brain, \url{https://github.com/yspennstate/math-brain-public}.
+
+\section*{Funding}
+The research presented in this paper was supported by the European Research Council (ERC) under the European Union's Horizon Europe research and innovation programme (grant agreement No.~101041711), by the Simons Foundation as part of the Collaboration on the Mathematical and Scientific Foundations of Deep Learning, by Convex Nexus Capital, by the Israel Science Foundation (grant number 2258/19), by the Israel Science Foundation (ISF Grant 4101/25), and by Axia through the BRAG Research Partnership. Computational resources were provided in part by Google Cloud through its education credits program (credit 530550103).
+
+\section*{Declaration of competing interest}
+The author holds equity in Convex Nexus Capital and has a management role at Convex Nexus Capital. Convex Nexus Capital is included in the funding declaration above.
+
+\begin{thebibliography}{99}
+\bibitem{Besse} A.~L.~Besse, \emph{Einstein manifolds}, Springer, 1987.
+\bibitem{CHI} H.-D.~Cao, R.~Hamilton and T.~Ilmanen, \emph{Gaussian densities and stability for some Ricci solitons}, \href{https://arxiv.org/abs/math/0404165}{arXiv:math/0404165}, 2004.
+\bibitem{GG} J.~Gasqui and H.~Goldschmidt, \emph{Radon transforms and spectral rigidity on the complex quadrics and the real Grassmannians of rank two}, J. Reine Angew. Math. \textbf{480} (1996), 1--69.
+\bibitem{HS} Y.~Homma and U.~Semmelmann, \emph{Eigenvalue estimates and stability of positive quaternion-K\"ahler manifolds}, \href{https://arxiv.org/abs/2604.01333}{arXiv:2604.01333}, 2026.
+\bibitem{Koiso} N.~Koiso, \emph{Rigidity and stability of Einstein metrics --- the case of compact symmetric spaces}, Osaka J. Math. \textbf{17} (1980), 51--73.
+\bibitem{Kroencke} K.~Kr\"oncke, \emph{Stability and instability of Ricci solitons}, Calc. Var. Partial Differential Equations \textbf{53} (2015), 265--287.
+\bibitem{LW} J.~Lauret and C.~Will, \emph{On the stability of homogeneous Einstein manifolds II}, J. London Math. Soc. (2) \textbf{106} (2022), 3638--3669.
+\bibitem{Salamon} S.~Salamon, \emph{Quaternionic K\"ahler manifolds}, Invent. Math. \textbf{67} (1982), 143--171.
+\bibitem{Sch} P.~Schwahn, \emph{Stability of Einstein metrics on symmetric spaces of compact type}, Ann. Global Anal. Geom. \textbf{61} (2022), 333--357.
+\bibitem{SS} P.~Schwahn and U.~Semmelmann, \emph{Einstein metrics, their moduli spaces and stability}, \href{https://arxiv.org/abs/2507.18463v3}{arXiv:2507.18463v3}, 2026.
+\bibitem{SW} U.~Semmelmann and G.~Weingart, \emph{Stability of compact symmetric spaces}, J. Geom. Anal. \textbf{32} (2022), Paper No. 137.
+\bibitem{SWWK} U.~Semmelmann, C.~Wang and M.~Y.-K.~Wang, \emph{On the linear stability of nearly K\"ahler 6-manifolds}, Ann. Global Anal. Geom. \textbf{57} (2020), 15--22, \href{https://doi.org/10.1007/s10455-019-09686-5}{doi:10.1007/s10455-019-09686-5}.
+\bibitem{SWWS} U.~Semmelmann, C.~Wang and M.~Y.-K.~Wang, \emph{Linear instability of Sasaki Einstein and nearly parallel $G_2$ manifolds}, \href{https://arxiv.org/abs/2011.11965}{arXiv:2011.11965}, 2020.
+\bibitem{WW} C.~Wang and M.~Y.-K.~Wang, \emph{Stability of Einstein metrics on fiber bundles}, J. Geom. Anal. \textbf{31} (2021), 490--515, \href{https://arxiv.org/abs/1808.05679}{arXiv:1808.05679}.
+\bibitem{MathBrainRepo} Y.~Shmalo, \emph{Math Brain: description of the method}, 2026. \url{https://github.com/yspennstate/math-brain-public}.
+\bibitem{MathBrainPaper} Y.~Shmalo, \emph{Math Brain: shared, auditable memory for multi-agent mathematical research}, November 2026. \url{https://doi.org/10.5281/zenodo.24156239}. Repository \url{https://github.com/yspennstate/math-brain-shared-auditable-memory}.
+\bibitem{BrainFramework} Y.~Shmalo, \emph{Brain Framework: description of the method}, 2026. \url{https://github.com/yspennstate/brain-framework-public}.
+\end{thebibliography}
+
+\begingroup\large
+\section*{Declaration of generative AI and AI-assisted technologies}
+\endgroup
+This paper is part of a broader research project on AI proving problems; the author chose the problem area, the stability of Einstein metrics, and directed the research. An agent running OpenAI Codex (model \texttt{gpt-6.3-astra}) proved that the K\"ahler--Einstein metric on $G_2/U(2)$ is unstable by pulling two-forms back from $G_2/SO(4)$, and constructed the destabilising tensors on $SO(2k+3)/(U(k)\times SO(3))$. An agent running Anthropic's Claude (model Claude Sonnet 5.6), working by hand, checked these statements by computing them again. A second Claude agent stated the argument as Proposition~\ref{prop:criterion}, wrote the proofs in the form given here, derived Corollary~\ref{cor:twistor}, wrote the program \texttt{check\_stability.py} and wrote the manuscript. Two further Claude agents then audited by hand the results on the first two families, one the proofs and one the citations and the statements of priority. For the symplectic family an agent running OpenAI Codex (model \texttt{gpt-6.3-astra}) proposed the quadratic form and the sign condition of Section~\ref{sec:sp}. A further Claude agent, working by hand, wrote the proof given in that section. The Claude agent that wrote the manuscript wrote the programs \texttt{check\_symplectic.py} and \texttt{check\_identity.py} to test that proof. Another Claude agent, working by hand, audited the theorem and the proofs of Section~\ref{sec:sp}. The instability of $Z_1$ and the stability of the symmetric spaces underneath are taken from the literature cited; we know of no earlier proof of Theorem~\ref{thm:g2}, of Theorem~\ref{thm:so} for $k\ge2$, or of Theorem~\ref{thm:sp}. Statements quoted from arXiv preprints were checked against the arXiv texts. The computer checks are the three programs named above; the third verifies the algebraic identity of Proposition~\ref{prop:sp-form} and the value in Theorem~\ref{thm:sp}, symbolically in $k$ and $p$. No proof assistant was used, so the proofs have no formal certification, and no person has refereed them. The author takes full responsibility for the content.
+
+\bigskip
+\section*{Table of notation}
+\phantomsection\label{sec:notation}
+For each symbol the table links to its section and to the page where it is introduced. A letter with two meanings has a row for each.
+
+\begingroup\small
+\renewcommand{\arraystretch}{1.45}
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.23\textwidth}>{\raggedright\arraybackslash}p{0.44\textwidth}>{\raggedright\arraybackslash}p{0.09\textwidth}>{\raggedright\arraybackslash}p{0.11\textwidth}@{}}
+\toprule
+Symbol & Meaning & Section & Introduced\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+$g$, $E$ & Einstein metric and its constant, $\mathrm{Ric}=Eg$ & \mbox{\hyperref[sec:intro]{\S\ref*{sec:intro}}} & \mbox{\hyperref[nt:l36]{p.~\pageref*{nt:l36}}}\\
+$h$ & TT symmetric two-tensor & \mbox{\hyperref[sec:intro]{\S\ref*{sec:intro}}} & \mbox{\hyperref[nt:l36]{p.~\pageref*{nt:l36}}}\\
+$\nabla$, $\mathring R$, $\EO$ & Levi-Civita connection, curvature action, Einstein operator & \mbox{\hyperref[sec:intro]{\S\ref*{sec:intro}}} & \mbox{\hyperref[nt:l36]{p.~\pageref*{nt:l36}}}\\
+$\mathrm{Ric}$, $L^2$ & Ricci tensor, the space of square-integrable tensors & \mbox{\hyperref[sec:intro]{\S\ref*{sec:intro}}} & \mbox{\hyperref[nt:l36]{p.~\pageref*{nt:l36}}}\\
+$b_2$ & second Betti number & \mbox{\hyperref[sec:intro]{\S\ref*{sec:intro}}} & \mbox{\hyperref[nt:l38]{p.~\pageref*{nt:l38}}}\\
+$Z_k$, $k$ & the flag manifold $SO(2k+3)/(U(k)\times SO(3))$ and its index & \mbox{\hyperref[sec:intro]{\S\ref*{sec:intro}}} & \mbox{\hyperref[nt:l41]{p.~\pageref*{nt:l41}}}\\
+$\mathrm{SO}$, $\mathrm U$, $G_2$ & special orthogonal, unitary and exceptional compact groups & \mbox{\hyperref[sec:intro]{\S\ref*{sec:intro}}} & \mbox{\hyperref[nt:l41]{p.~\pageref*{nt:l41}}}\\
+$\mathbb R$, $\mathbb C$, $\mathbb R^3$, $\mathbb R^{2k}$, $\mathbb R^5$, $\mathbb R^7$ & real and complex numbers and coordinate spaces & \mbox{\hyperref[sec:intro]{\S\ref*{sec:intro}}} & \mbox{\hyperref[nt:words]{p.~\pageref*{nt:words}}}\\
+$(Z,g,J)$ & closed K\"ahler--Einstein manifold & \mbox{\hyperref[sec:criterion]{\S\ref*{sec:criterion}}} & \mbox{\hyperref[nt:l58]{p.~\pageref*{nt:l58}}}\\
+$\LL$, $\Delta$, $\delta$, $d$ & Lichnerowicz Laplacian, Hodge Laplacian, codifferential, exterior derivative & \mbox{\hyperref[sec:criterion]{\S\ref*{sec:criterion}}} & \mbox{\hyperref[nt:l58]{p.~\pageref*{nt:l58}}}\\
+$\pi$, $M$ & submersion and its base & \mbox{\hyperref[sec:criterion]{\S\ref*{sec:criterion}}} & \mbox{\hyperref[nt:l61]{p.~\pageref*{nt:l61}}}\\
+$W$, $\psi$, $\lambda$ & space of two-forms on $M$, a member of it, its eigenvalue & \mbox{\hyperref[sec:criterion]{\S\ref*{sec:criterion}}} & \mbox{\hyperref[nt:l61]{p.~\pageref*{nt:l61}}}\\
+$\tilde X$, $\tilde Y$, $U$ & horizontal lift, vertical vector & \mbox{\hyperref[sec:criterion]{\S\ref*{sec:criterion}}} & \mbox{\hyperref[nt:l61]{p.~\pageref*{nt:l61}}}\\
+$\varphi$, $v$ & in the proof of Proposition~\ref*{prop:criterion}: pull-back of $\psi$, volume of a fibre & \mbox{\hyperref[sec:criterion]{\S\ref*{sec:criterion}}} & \mbox{\hyperref[nt:l71]{p.~\pageref*{nt:l71}}}\\
+$X_i$, $X_j$, $V_a$ & horizontal and vertical frame fields & \mbox{\hyperref[sec:criterion]{\S\ref*{sec:criterion}}} & \mbox{\hyperref[nt:l71]{p.~\pageref*{nt:l71}}}\\
+$G$, $K$, $H$, $B$ & group, symmetric and isotropy subgroups, Killing form & \mbox{\hyperref[sec:examples]{\S\ref*{sec:examples}}} & \mbox{\hyperref[nt:l87]{p.~\pageref*{nt:l87}}}\\
+$\mathfrak g,\mathfrak k,\mathfrak h,\mathfrak p,\mathfrak q$ & Lie algebras and complements & \mbox{\hyperref[sec:examples]{\S\ref*{sec:examples}}} & \mbox{\hyperref[nt:l87]{p.~\pageref*{nt:l87}}}\\
+$g_0$ & K\"ahler--Einstein metric in the Killing normalisation & \mbox{\hyperref[sec:examples]{\S\ref*{sec:examples}}} & \mbox{\hyperref[nt:l87]{p.~\pageref*{nt:l87}}}\\
+$P$, $J_0$, $e_p$, $\R^{2k+3}$ & $2k$-plane, its complex structure, a basis of it, the space containing it & \mbox{\hyperref[sec:examples]{\S\ref*{sec:examples}}} & \mbox{\hyperref[nt:l94]{p.~\pageref*{nt:l94}}}\\
+$\mathrm{Hom}$, $\mathrm{tr}$ & space of linear maps, trace & \mbox{\hyperref[sec:examples]{\S\ref*{sec:examples}}} & \mbox{\hyperref[nt:l94]{p.~\pageref*{nt:l94}}}\\
+$P^\perp$, $\mathfrak{so}$ & orthogonal complement, Lie algebra of the special orthogonal group & \mbox{\hyperref[sec:examples]{\S\ref*{sec:examples}}} & \mbox{\hyperref[nt:l94]{p.~\pageref*{nt:l94}}}\\
+$v$, $v^\perp$, $\psi_v$ & in \S\ref*{sec:examples}: vector of the representation, its normal part, the form built from it & \mbox{\hyperref[sec:examples]{\S\ref*{sec:examples}}} & \mbox{\hyperref[nt:l98]{p.~\pageref*{nt:l98}}}\\
+$V$, $\mathbb C^2_H$, $\mathbb C^2_E$ & representations of $G_2$ and of the two factors of $SO(4)$ & \mbox{\hyperref[sec:examples]{\S\ref*{sec:examples}}} & \mbox{\hyperref[nt:l114]{p.~\pageref*{nt:l114}}}\\
+$\Lambda^2$, $\Lambda^{q-2}$, $S^2$, $V_{\mathbb C}$, $\mathfrak p_{\mathbb C}$, $\mathbb C^k$, $\mathrm{Sp}$, $\mathfrak{sp}$ & exterior powers, symmetric powers, complexifications, compact symplectic group and its Lie algebra & \mbox{\hyperref[sec:examples]{\S\ref*{sec:examples}}} & \mbox{\hyperref[nt:l114]{p.~\pageref*{nt:l114}}}\\
+$e_a$, $E_{ap}$ & basis of $P^\perp$; the map of $\mathrm{Hom}(P,P^\perp)$ sending $e_p$ to $e_a$ & \mbox{\hyperref[sec:examples]{\S\ref*{sec:examples}}} & \mbox{\hyperref[nt:l122]{p.~\pageref*{nt:l122}}}\\
+$q$ & dimension of the orthogonal factor & \mbox{\hyperref[sec:examples]{\S\ref*{sec:examples}}} & \mbox{\hyperref[nt:l122]{p.~\pageref*{nt:l122}}}\\
+$\mu$, $n$, $Q$ & Einstein constant, quaternionic dimension, quaternionic structure & \mbox{\hyperref[sec:twistor]{\S\ref*{sec:twistor}}} & \mbox{\hyperref[nt:l148]{p.~\pageref*{nt:l148}}}\\
+$TM$, $\mathrm{End}(TM)$, $\Gamma$ & tangent bundle, its endomorphisms, smooth sections & \mbox{\hyperref[sec:twistor]{\S\ref*{sec:twistor}}} & \mbox{\hyperref[nt:l148]{p.~\pageref*{nt:l148}}}\\
+$\Sym$, $z$ & two-forms commuting with $Q$, point of the twistor space & \mbox{\hyperref[sec:twistor]{\S\ref*{sec:twistor}}} & \mbox{\hyperref[nt:l148]{p.~\pageref*{nt:l148}}}\\
+$\alpha$ & the one-form $\delta\psi$ & \mbox{\hyperref[sec:twistor]{\S\ref*{sec:twistor}}} & \mbox{\hyperref[nt:l155]{p.~\pageref*{nt:l155}}}\\
+$\mathrm{scal}$ & scalar curvature of the quaternion-K\"ahler metric & \mbox{\hyperref[sec:twistor]{\S\ref*{sec:twistor}}} & \mbox{\hyperref[nt:scal]{p.~\pageref*{nt:scal}}}\\
+$n$, $k$, $p$, $Z$ & in \S\ref*{sec:sp}: $n=k+p$ and $\mathrm{Sp}(n)/(\mathrm U(k)\times\mathrm{Sp}(p))$ & \mbox{\hyperref[sec:sp]{\S\ref*{sec:sp}}} & \mbox{\hyperref[nt:l164]{p.~\pageref*{nt:l164}}}\\
+$F(k,p)$ & polynomial whose negativity gives instability & \mbox{\hyperref[sec:sp]{\S\ref*{sec:sp}}} & \mbox{\hyperref[nt:l164]{p.~\pageref*{nt:l164}}}\\
+$\nu$, $L$, $A$, $B$ & abbreviations in $k$, $p$ (in \S\ref*{sec:sp}) & \mbox{\hyperref[sec:sp]{\S\ref*{sec:sp}}} & \mbox{\hyperref[nt:l168]{p.~\pageref*{nt:l168}}}\\
+$\theta=(\alpha,\beta,\gamma,\delta,\varepsilon)$, $\theta_*$ & coefficients of $A_\theta$; the destabilising choice & \mbox{\hyperref[sec:sp]{\S\ref*{sec:sp}}} & \mbox{\hyperref[nt:l172]{p.~\pageref*{nt:l172}}}\\
+$N_*$ & the value $N(\theta_*)$ at the chosen coefficients & \mbox{\hyperref[sec:sp]{\S\ref*{sec:sp}}} & \mbox{\hyperref[nt:l179]{p.~\pageref*{nt:l179}}}\\
+$\mathbb H$, $i$, $j$, $M^*$, $\langle M,M^\prime\rangle$, $|M|$ & quaternions, units, conjugate transpose, inner product and norm & \mbox{\hyperref[ssec:sp-space]{\S\ref*{ssec:sp-space}}} & \mbox{\hyperref[nt:l205]{p.~\pageref*{nt:l205}}}\\
+$\mathfrak m$, $X_x$, $x$, $w$, $x'$, $w'$ & tangent space $\mathfrak p\oplus\mathfrak q$ of $Z$ and its elements (in \S\ref*{sec:sp}) & \mbox{\hyperref[ssec:sp-space]{\S\ref*{ssec:sp-space}}} & \mbox{\hyperref[nt:l205]{p.~\pageref*{nt:l205}}}\\
+$I_k$, $M_k$, $M_{k\times p}$ & identity matrix, spaces of matrices & \mbox{\hyperref[ssec:sp-space]{\S\ref*{ssec:sp-space}}} & \mbox{\hyperref[nt:l205]{p.~\pageref*{nt:l205}}}\\
+$\operatorname{Re}$ & real part, taken with the trace of a quaternionic matrix & \mbox{\hyperref[ssec:sp-space]{\S\ref*{ssec:sp-space}}} & \mbox{\hyperref[nt:l205]{p.~\pageref*{nt:l205}}}\\
+$\Pi_\pm$, $\omega_{12}$ & projections to the parts commuting and anticommuting with $i$; a bracket component & \mbox{\hyperref[ssec:sp-space]{\S\ref*{ssec:sp-space}}} & \mbox{\hyperref[nt:l211]{p.~\pageref*{nt:l211}}}\\
+$Q$, $g_1$, $J$, $\Phi$, $\chi$, $c_1$ & in \S\ref*{sec:sp}: invariant inner product, metric $2g$, complex structure, its generator, a character, the first Chern class & \mbox{\hyperref[ssec:sp-space]{\S\ref*{ssec:sp-space}}} & \mbox{\hyperref[nt:l215]{p.~\pageref*{nt:l215}}}\\
+$\mathrm{diag}$, $\mathrm{ad}$ & block diagonal matrix, adjoint action of a Lie algebra element & \mbox{\hyperref[ssec:sp-space]{\S\ref*{ssec:sp-space}}} & \mbox{\hyperref[nt:l215]{p.~\pageref*{nt:l215}}}\\
+$V$, $v$, $\Lambda^2_0$ & in \S\ref*{sec:sp}: quaternionic Hermitian matrices of real trace zero, an element, and the primitive part of an exterior square & \mbox{\hyperref[ssec:sp-tensors]{\S\ref*{ssec:sp-tensors}}} & \mbox{\hyperref[nt:l221]{p.~\pageref*{nt:l221}}}\\
+$P$, $R$, $S$, $s$, $t$, $\tau$, $P_0$, $P_-$, $S_0$ & blocks of $v$ and their parts & \mbox{\hyperref[ssec:sp-tensors]{\S\ref*{ssec:sp-tensors}}} & \mbox{\hyperref[nt:l225]{p.~\pageref*{nt:l225}}}\\
+$A_\theta(v)$, $u$, $u^\prime$, $g_*X$, $g$ & the endomorphism of $\mathfrak m$, two of its coefficients, a tangent vector translated by the group element & \mbox{\hyperref[ssec:sp-tensors]{\S\ref*{ssec:sp-tensors}}} & \mbox{\hyperref[nt:l231]{p.~\pageref*{nt:l231}}}\\
+$\varphi_v$, $h_v$ & in \S\ref*{sec:sp}: the two-form and the symmetric tensor defined by $v$ & \mbox{\hyperref[ssec:sp-tensors]{\S\ref*{ssec:sp-tensors}}} & \mbox{\hyperref[nt:l235]{p.~\pageref*{nt:l235}}}\\
+$(v_\lambda)$, $N(\theta,\theta^\prime)$, $\mathrm{vol}$ & orthonormal basis of $V$, the trace form summed over the basis, volume & \mbox{\hyperref[ssec:sp-tensors]{\S\ref*{ssec:sp-tensors}}} & \mbox{\hyperref[nt:l237]{p.~\pageref*{nt:l237}}}\\
+$e$, $\mathcal B$, $E_{ml}$, $q$, $h$ & in \S\ref*{sec:sp}: basis element, real basis of $M_{k\times p}(\mathbb H)$, matrix unit, quaternion unit, any quaternion & \mbox{\hyperref[ssec:sp-tensors]{\S\ref*{ssec:sp-tensors}}} & \mbox{\hyperref[nt:l243]{p.~\pageref*{nt:l243}}}\\
+$I$, $I_p$, $\bar z$, $\bar q$, $\bar h$ & identity matrices, conjugates of a complex matrix, a unit and a quaternion & \mbox{\hyperref[ssec:sp-tensors]{\S\ref*{ssec:sp-tensors}}} & \mbox{\hyperref[nt:l243]{p.~\pageref*{nt:l243}}}\\
+$C$, $D$, $M$, $M^\prime$ & arbitrary matrices in the sum rules & \mbox{\hyperref[ssec:sp-tensors]{\S\ref*{ssec:sp-tensors}}} & \mbox{\hyperref[nt:l250]{p.~\pageref*{nt:l250}}}\\
+$z$, $\mathcal Z$, $e_m$ & in \S\ref*{sec:sp}: symmetric complex matrices and their bases & \mbox{\hyperref[ssec:sp-tensors]{\S\ref*{ssec:sp-tensors}}} & \mbox{\hyperref[nt:l250]{p.~\pageref*{nt:l250}}}\\
+$\lambda_a$ & eigenvalues of $P_0$ & \mbox{\hyperref[ssec:sp-tensors]{\S\ref*{ssec:sp-tensors}}} & \mbox{\hyperref[nt:l255]{p.~\pageref*{nt:l255}}}\\
+$a$ & an $H$-equivariant map that describes a homogeneous family of forms & \mbox{\hyperref[ssec:sp-div]{\S\ref*{ssec:sp-div}}} & \mbox{\hyperref[nt:l262]{p.~\pageref*{nt:l262}}}\\
+$P^\prime$, $R^\prime$, $S^\prime$ & blocks of a bracket with $v$ & \mbox{\hyperref[ssec:sp-div]{\S\ref*{ssec:sp-div}}} & \mbox{\hyperref[nt:l270]{p.~\pageref*{nt:l270}}}\\
+$\theta_0$ & the coefficient direction $(1,0,-1,-1,-1)$ & \mbox{\hyperref[ssec:sp-div]{\S\ref*{ssec:sp-div}}} & \mbox{\hyperref[nt:l273]{p.~\pageref*{nt:l273}}}\\
+$f_v$, $\eta_v$, $d^c$, $c_1$, $c_2$ & in the proof: the function $\tau$, a one-form, the twisted differential, two constants & \mbox{\hyperref[ssec:sp-div]{\S\ref*{ssec:sp-div}}} & \mbox{\hyperref[nt:divpf]{p.~\pageref*{nt:divpf}}}\\
+$\sigma_v$, $T(\theta)$, $f_a$, $f_b$, $f_c$ & $\varphi_v/4$, $|d\sigma_v|^2$ summed over the basis, frame of $\mathfrak m$ & \mbox{\hyperref[ssec:sp-d]{\S\ref*{ssec:sp-d}}} & \mbox{\hyperref[nt:l294]{p.~\pageref*{nt:l294}}}\\
+$\mathcal S$, $\mathcal S_1$, $\mathcal S_2$, $\mathcal S_3$, $\eta$ & the quadratic form in $\theta$ and its parts; also its polarisation, evaluated against a second coefficient vector & \mbox{\hyperref[ssec:sp-d]{\S\ref*{ssec:sp-d}}} & \mbox{\hyperref[nt:l308]{p.~\pageref*{nt:l308}}}\\
+$\varsigma$, $\rho$, $\kappa$ & the differences and sum $\alpha+\varepsilon$, $\gamma-\varepsilon$, $\delta-\varepsilon$ & \mbox{\hyperref[ssec:sp-d]{\S\ref*{ssec:sp-d}}} & \mbox{\hyperref[nt:l317]{p.~\pageref*{nt:l317}}}\\
+$f$, $z_a$, $w_a$, $m$, $\mathsf A$, $\mathfrak S_3$, $\pi$ & data of the case of three arguments in $\mathfrak q$; here $\pi$ is a permutation & \mbox{\hyperref[ssec:sp-d]{\S\ref*{ssec:sp-d}}} & \mbox{\hyperref[nt:l322]{p.~\pageref*{nt:l322}}}\\
+$\sum_{\mathrm{cyc}}$, $\{a,b\}$ & sum over cyclic permutations, the anticommutator $ab+ba$ & \mbox{\hyperref[ssec:sp-d]{\S\ref*{ssec:sp-d}}} & \mbox{\hyperref[nt:l322]{p.~\pageref*{nt:l322}}}\\
+$\operatorname{Im}$, $\mathrm{sgn}$, $\mathrm{id}$ & imaginary part, sign of a permutation, identity permutation & \mbox{\hyperref[ssec:sp-d]{\S\ref*{ssec:sp-d}}} & \mbox{\hyperref[nt:l322]{p.~\pageref*{nt:l322}}}\\
+$T_{\mathfrak{qqq}}$, $T_{\mathfrak{qqp}}$, $T_{\mathfrak{qpp}}$, $T_{\mathfrak{ppp}}$ & parts of $T$ by the types of the three arguments; the page link is to the first of the four & \mbox{\hyperref[ssec:sp-d]{\S\ref*{ssec:sp-d}}} & \mbox{\hyperref[nt:tq]{p.~\pageref*{nt:tq}}}\\
+$\mathsf K$, $\Sigma_0$, $r$ & data of the case of two arguments in $\mathfrak q$ & \mbox{\hyperref[ssec:sp-d]{\S\ref*{ssec:sp-d}}} & \mbox{\hyperref[nt:l335]{p.~\pageref*{nt:l335}}}\\
+$\Phi_w$ & endomorphism in the case of one argument in $\mathfrak q$ & \mbox{\hyperref[ssec:sp-d]{\S\ref*{ssec:sp-d}}} & \mbox{\hyperref[nt:l348]{p.~\pageref*{nt:l348}}}\\
+$r_a$, $\Sigma_a$, $\Xi_a$, $\Omega$, $\mu$ & data of the case of three arguments in $\mathfrak p$ & \mbox{\hyperref[ssec:sp-d]{\S\ref*{ssec:sp-d}}} & \mbox{\hyperref[nt:l362]{p.~\pageref*{nt:l362}}}\\
+$\mathsf T$, $\mathsf P$, $\mathsf Q$, $\Theta$, $a$, $b$, $c$, $d$ & a four-linear trace, three three-forms, and their matrix arguments & \mbox{\hyperref[ssec:sp-d]{\S\ref*{ssec:sp-d}}} & \mbox{\hyperref[nt:l369]{p.~\pageref*{nt:l369}}}\\
+$\langle F,F^\prime\rangle$, $F$, $F'$ & summed inner product of two three-forms, and the forms & \mbox{\hyperref[ssec:sp-d]{\S\ref*{ssec:sp-d}}} & \mbox{\hyperref[nt:l379]{p.~\pageref*{nt:l379}}}\\
+$\mathsf G$, $w$, $x$, $y$, $z$ & the word sums, over an ordering of four matrices & \mbox{\hyperref[ssec:sp-d]{\S\ref*{ssec:sp-d}}} & \mbox{\hyperref[nt:gram]{p.~\pageref*{nt:gram}}}\\
+$\mathsf P_a$, $\mathsf Q_a$ & the values of $\mathsf P$ and $\mathsf Q$ at $R=a$ & \mbox{\hyperref[ssec:sp-d]{\S\ref*{ssec:sp-d}}} & \mbox{\hyperref[nt:pa]{p.~\pageref*{nt:pa}}}\\
+$\iota_R$ & contraction of a form with $R$ & \mbox{\hyperref[ssec:sp-d]{\S\ref*{ssec:sp-d}}} & \mbox{\hyperref[nt:iota]{p.~\pageref*{nt:iota}}}\\
+$\mathrm{Gr}_2(\mathbb C^4)$ & Grassmannian of complex two-planes in $\mathbb C^4$ & \mbox{\hyperref[sec:check]{\S\ref*{sec:check}}} & \mbox{\hyperref[nt:l470]{p.~\pageref*{nt:l470}}}\\
+\end{longtable}
+\endgroup
+
+\end{document}
